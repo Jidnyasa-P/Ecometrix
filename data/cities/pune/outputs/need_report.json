@@ -39,7 +39,7 @@
       {
         "a": "balanced",
         "b": "heat_first",
-        "spearman": 0.833,
+        "spearman": 0.834,
         "top_decile_overlap_pct": 54.2
       },
       {
@@ -52,25 +52,25 @@
         "a": "balanced",
         "b": "growth_aware",
         "spearman": 0.979,
-        "top_decile_overlap_pct": 86.8
+        "top_decile_overlap_pct": 86.9
       },
       {
         "a": "heat_first",
         "b": "access_first",
-        "spearman": 0.595,
+        "spearman": 0.597,
         "top_decile_overlap_pct": 35.6
       },
       {
         "a": "heat_first",
         "b": "growth_aware",
-        "spearman": 0.711,
-        "top_decile_overlap_pct": 43.8
+        "spearman": 0.712,
+        "top_decile_overlap_pct": 44.0
       },
       {
         "a": "access_first",
         "b": "growth_aware",
         "spearman": 0.952,
-        "top_decile_overlap_pct": 89.3
+        "top_decile_overlap_pct": 89.2
       }
     ],
     "no_regret_cells": 234,
