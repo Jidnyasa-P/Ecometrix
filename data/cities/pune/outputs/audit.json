@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:51:45+00:00",
+  "generated_at": "2026-12-09T15:49:53+00:00",
   "checks": [
     {
       "id": "boundary",
@@ -31,7 +31,7 @@
           "title": "Landsat 8/9 LST",
           "first_observation": "2026-06-17",
           "last_observation": "2026-11-16",
-          "age_days": 22,
+          "age_days": 23,
           "scenes": 11,
           "clear_days": 11,
           "valid_cells_pct": 100.0,
@@ -40,13 +40,13 @@
         },
         "sentinel2": {
           "title": "Sentinel-2 NDVI",
-          "first_observation": "2026-06-12",
+          "first_observation": "2026-06-17",
           "last_observation": "2026-12-04",
-          "age_days": 4,
-          "scenes": 27,
-          "clear_days": 27,
+          "age_days": 5,
+          "scenes": 26,
+          "clear_days": 26,
           "valid_cells_pct": 100.0,
-          "mean_clear_observations_per_cell": 18.921,
+          "mean_clear_observations_per_cell": 18.488,
           "window_days": 180
         }
       },
@@ -103,10 +103,10 @@
       "status": "pass",
       "rule": "Enough mapped public green space to compute who already has access.",
       "evidence": {
-        "public_green_polygons": 669,
-        "public_green_qualifying_polygons": 242,
-        "public_green_total_ha": 774.0,
-        "public_green_qualifying_ha": 693.2,
+        "public_green_polygons": 670,
+        "public_green_qualifying_polygons": 243,
+        "public_green_total_ha": 775.4,
+        "public_green_qualifying_ha": 694.5,
         "forest_reserve_polygons": 105,
         "open_green_polygons": 500
       },
