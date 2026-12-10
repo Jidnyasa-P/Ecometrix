@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:49:53+00:00",
+  "generated_at": "2026-12-10T17:34:11+00:00",
   "checks": [
     {
       "id": "boundary",
@@ -31,7 +31,7 @@
           "title": "Landsat 8/9 LST",
           "first_observation": "2026-06-17",
           "last_observation": "2026-11-16",
-          "age_days": 23,
+          "age_days": 24,
           "scenes": 11,
           "clear_days": 11,
           "valid_cells_pct": 100.0,
@@ -41,12 +41,12 @@
         "sentinel2": {
           "title": "Sentinel-2 NDVI",
           "first_observation": "2026-06-17",
-          "last_observation": "2026-12-04",
-          "age_days": 5,
-          "scenes": 26,
-          "clear_days": 26,
+          "last_observation": "2026-12-09",
+          "age_days": 1,
+          "scenes": 27,
+          "clear_days": 27,
           "valid_cells_pct": 100.0,
-          "mean_clear_observations_per_cell": 18.488,
+          "mean_clear_observations_per_cell": 19.487,
           "window_days": 180
         }
       },
