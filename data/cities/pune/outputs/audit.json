@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:55:28+00:00",
+  "generated_at": "2026-12-14T18:18:50+00:00",
   "checks": [
     {
       "id": "boundary",
@@ -29,24 +29,24 @@
       "evidence": {
         "landsat": {
           "title": "Landsat 8/9 LST",
-          "first_observation": "2026-06-17",
+          "first_observation": "2026-07-19",
           "last_observation": "2026-12-10",
-          "age_days": 3,
-          "scenes": 13,
-          "clear_days": 13,
+          "age_days": 4,
+          "scenes": 12,
+          "clear_days": 12,
           "valid_cells_pct": 100.0,
-          "mean_clear_observations_per_cell": 11.571,
+          "mean_clear_observations_per_cell": 10.877,
           "window_days": 180
         },
         "sentinel2": {
           "title": "Sentinel-2 NDVI",
-          "first_observation": "2026-06-17",
+          "first_observation": "2026-06-27",
           "last_observation": "2026-12-09",
-          "age_days": 4,
-          "scenes": 27,
-          "clear_days": 27,
+          "age_days": 5,
+          "scenes": 26,
+          "clear_days": 26,
           "valid_cells_pct": 100.0,
-          "mean_clear_observations_per_cell": 19.487,
+          "mean_clear_observations_per_cell": 18.72,
           "window_days": 180
         }
       },
@@ -103,12 +103,12 @@
       "status": "pass",
       "rule": "Enough mapped public green space to compute who already has access.",
       "evidence": {
-        "public_green_polygons": 670,
-        "public_green_qualifying_polygons": 243,
-        "public_green_total_ha": 775.3,
-        "public_green_qualifying_ha": 694.5,
+        "public_green_polygons": 671,
+        "public_green_qualifying_polygons": 244,
+        "public_green_total_ha": 776.0,
+        "public_green_qualifying_ha": 695.2,
         "forest_reserve_polygons": 105,
-        "open_green_polygons": 500
+        "open_green_polygons": 499
       },
       "note": "OpenStreetMap is crowd-sourced. Compare against the municipality's own park list before relying on it for decisions."
     },

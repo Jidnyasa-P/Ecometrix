@@ -1,7 +1,7 @@
 {
   "pipeline_version": "0.4.0",
-  "generated_at": "2026-12-13T16:55:28+00:00",
-  "git_sha": "13ad8c459a5cd4327c0896e97ff7a30acc5165ae",
+  "generated_at": "2026-12-14T18:18:50+00:00",
+  "git_sha": "b8013001c0ecee9bb4cf04e2d696dc71e3415587",
   "city": "Pune",
   "city_slug": "pune",
   "country": "India",
@@ -73,13 +73,13 @@
       "source": "https://www.openstreetmap.org (Overpass API)",
       "status": "ok",
       "detail": {
-        "vintage": "queried 2026-12-13",
-        "public_green_polygons": 670,
-        "public_green_qualifying_polygons": 243,
-        "public_green_total_ha": 775.3,
-        "public_green_qualifying_ha": 694.5,
+        "vintage": "queried 2026-12-14",
+        "public_green_polygons": 671,
+        "public_green_qualifying_polygons": 244,
+        "public_green_total_ha": 776.0,
+        "public_green_qualifying_ha": 695.2,
         "forest_reserve_polygons": 105,
-        "open_green_polygons": 500
+        "open_green_polygons": 499
       }
     },
     "worldcover": {
@@ -121,14 +121,14 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-06-17/2026-12-13",
-        "first_observation": "2026-06-17",
+        "vintage": "latest available; rolling window 2026-06-18/2026-12-14",
+        "first_observation": "2026-07-19",
         "last_observation": "2026-12-10",
-        "age_days": 3,
-        "scenes": 13,
-        "clear_days": 13,
+        "age_days": 4,
+        "scenes": 12,
+        "clear_days": 12,
         "valid_cells_pct": 100.0,
-        "mean_clear_observations_per_cell": 11.571,
+        "mean_clear_observations_per_cell": 10.877,
         "window_days": 180
       }
     },
@@ -139,14 +139,14 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-06-17/2026-12-13",
-        "first_observation": "2026-06-17",
+        "vintage": "latest available; rolling window 2026-06-18/2026-12-14",
+        "first_observation": "2026-06-27",
         "last_observation": "2026-12-09",
-        "age_days": 4,
-        "scenes": 27,
-        "clear_days": 27,
+        "age_days": 5,
+        "scenes": 26,
+        "clear_days": 26,
         "valid_cells_pct": 100.0,
-        "mean_clear_observations_per_cell": 19.487,
+        "mean_clear_observations_per_cell": 18.72,
         "window_days": 180
       }
     },

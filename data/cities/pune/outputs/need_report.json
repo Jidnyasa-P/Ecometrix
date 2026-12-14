@@ -45,7 +45,7 @@
       {
         "a": "balanced",
         "b": "access_first",
-        "spearman": 0.911,
+        "spearman": 0.912,
         "top_decile_overlap_pct": 76.0
       },
       {
@@ -57,7 +57,7 @@
       {
         "a": "heat_first",
         "b": "access_first",
-        "spearman": 0.597,
+        "spearman": 0.598,
         "top_decile_overlap_pct": 35.3
       },
       {
