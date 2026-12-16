@@ -43,7 +43,9 @@
   "candidate_sites": 11770,
   "no_regret_site_ids": [
     "896088410a3ffff:pocket_park",
-    "89608850993ffff:pocket_park"
+    "896088414cbffff:pocket_park",
+    "89608850993ffff:pocket_park",
+    "8960885289bffff:mini_forest"
   ],
   "no_regret_rule": "chosen in at least 75% of the solutions with no equity rule and a budget at or above the middle of the grid",
   "high_need_rule": "top third of candidate sites by the balanced need score",
@@ -230,34 +232,34 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.7025192214728022,
+        "gap": 0.7009483168742279,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 10,
+      "n_sites": 9,
       "by_type": {
-        "mini_forest": 1,
+        "mini_forest": 0,
         "pocket_park": 9
       },
       "cost_pv_inr": {
-        "p10": 38852322.698374145,
-        "p50": 42596357.8428359,
-        "p90": 46626030.73057214
+        "p10": 38749667.62030454,
+        "p50": 42695503.496440895,
+        "p90": 46623544.261555344
       },
       "cooling_person_degrees": {
-        "p10": 4732.05036638704,
-        "p50": 5566.656373400159,
-        "p90": 6571.44591777278
+        "p10": 5219.46564827441,
+        "p50": 6152.635518013365,
+        "p90": 7231.664170044014
       },
       "carbon_t_co2e": {
-        "p10": 44.278049628792466,
-        "p50": 56.19520680642771,
-        "p90": 68.2506881133656
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0
       },
-      "people_newly_served": 66649.24948120117,
-      "prob_within_budget": 0.468,
-      "high_need_share_of_spend": 0.899267370901924,
-      "objective_norm": 3.101476478453573,
+      "people_newly_served": 65521.0055847168,
+      "prob_within_budget": 0.456,
+      "high_need_share_of_spend": 1.0,
+      "objective_norm": 3.11785221519771,
       "sites": [
         {
           "site_id": "896088410a3ffff:pocket_park",
@@ -312,19 +314,6 @@
           "lng": 73.878657
         },
         {
-          "site_id": "896088501bbffff:pocket_park",
-          "h3": "896088501bbffff",
-          "type": "pocket_park",
-          "area_ha": 0.5208724607964088,
-          "cost_p50_inr": 3362823.1099685724,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7016.287063598633,
-          "high_need": false,
-          "lat": 18.504341,
-          "lng": 73.85814
-        },
-        {
           "site_id": "896088503d7ffff:pocket_park",
           "h3": "896088503d7ffff",
           "type": "pocket_park",
@@ -377,17 +366,17 @@
           "lng": 73.859145
         },
         {
-          "site_id": "8960885a807ffff:mini_forest",
-          "h3": "8960885a807ffff",
-          "type": "mini_forest",
-          "area_ha": 0.10235721703011423,
-          "cost_p50_inr": 891131.874460289,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 59.38355697264383,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.618163,
-          "lng": 73.877381
+          "site_id": "896088572bbffff:pocket_park",
+          "h3": "896088572bbffff",
+          "type": "pocket_park",
+          "area_ha": 0.6527166156982669,
+          "cost_p50_inr": 4257814.43329178,
+          "cooling_person_degrees_p50": 573.9690579895612,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5888.043167114258,
+          "high_need": true,
+          "lat": 18.479863,
+          "lng": 73.79663
         }
       ],
       "baseline_top_need": {
@@ -410,7 +399,7 @@
         },
         "objective_norm": 2.0517710526508215
       },
-      "gain_vs_top_need_pct": 51.16094334436419
+      "gain_vs_top_need_pct": 51.95907024663138
     },
     {
       "preset": "balanced",
@@ -632,35 +621,48 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.6051348174864846,
+        "gap": 0.6018334333370687,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 15,
+      "n_sites": 14,
       "by_type": {
-        "mini_forest": 2,
+        "mini_forest": 1,
         "pocket_park": 13
       },
       "cost_pv_inr": {
-        "p10": 78577490.68016072,
-        "p50": 85489126.50044711,
-        "p90": 91785640.01908486
+        "p10": 78750868.56356144,
+        "p50": 85572944.99917147,
+        "p90": 92069928.87360644
       },
       "cooling_person_degrees": {
-        "p10": 8807.481801838676,
-        "p50": 9965.81720741112,
-        "p90": 11204.658457253727
+        "p10": 8685.501095720238,
+        "p50": 9886.043853275758,
+        "p90": 11147.791353101387
       },
       "carbon_t_co2e": {
-        "p10": 411.98689343412116,
-        "p50": 506.7038024083709,
-        "p90": 599.4495339134874
+        "p10": 343.331296017945,
+        "p50": 438.32914910599845,
+        "p90": 523.5956798265273
       },
-      "people_newly_served": 93365.49736022949,
-      "prob_within_budget": 0.444,
-      "high_need_share_of_spend": 0.9429619977181437,
-      "objective_norm": 5.010640947670866,
+      "people_newly_served": 96817.48539733887,
+      "prob_within_budget": 0.434,
+      "high_need_share_of_spend": 0.9162112181325729,
+      "objective_norm": 5.052537560432406,
       "sites": [
+        {
+          "site_id": "8960884026fffff:pocket_park",
+          "h3": "8960884026fffff",
+          "type": "pocket_park",
+          "area_ha": 0.5111957186544341,
+          "cost_p50_inr": 3351437.0110907154,
+          "cooling_person_degrees_p50": 333.6583467057006,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5194.093505859375,
+          "high_need": false,
+          "lat": 18.64444,
+          "lng": 73.763417
+        },
         {
           "site_id": "896088410a3ffff:pocket_park",
           "h3": "896088410a3ffff",
@@ -673,19 +675,6 @@
           "high_need": true,
           "lat": 18.658059,
           "lng": 73.790371
-        },
-        {
-          "site_id": "896088414cbffff:pocket_park",
-          "h3": "896088414cbffff",
-          "type": "pocket_park",
-          "area_ha": 0.5419069069069068,
-          "cost_p50_inr": 3537702.1990325646,
-          "cooling_person_degrees_p50": 586.6201985996928,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5251.697418212891,
-          "high_need": true,
-          "lat": 18.655381,
-          "lng": 73.819606
         },
         {
           "site_id": "8960884317bffff:pocket_park",
@@ -753,6 +742,19 @@
           "lng": 73.857605
         },
         {
+          "site_id": "896088501c7ffff:pocket_park",
+          "h3": "896088501c7ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8977617170646822,
+          "cost_p50_inr": 5903647.460273495,
+          "cooling_person_degrees_p50": 880.794801454049,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8573.271423339844,
+          "high_need": true,
+          "lat": 18.509781,
+          "lng": 73.8646
+        },
+        {
           "site_id": "896088503d7ffff:pocket_park",
           "h3": "896088503d7ffff",
           "type": "pocket_park",
@@ -777,19 +779,6 @@
           "high_need": false,
           "lat": 18.502784,
           "lng": 73.890318
-        },
-        {
-          "site_id": "89608851487ffff:pocket_park",
-          "h3": "89608851487ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7044240570846073,
-          "cost_p50_inr": 4520416.6294063665,
-          "cooling_person_degrees_p50": 853.4636815870839,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5063.679473876953,
-          "high_need": true,
-          "lat": 18.548637,
-          "lng": 73.926246
         },
         {
           "site_id": "896088514dbffff:pocket_park",
@@ -831,19 +820,6 @@
           "lng": 73.800155
         },
         {
-          "site_id": "89608852ab7ffff:mini_forest",
-          "h3": "89608852ab7ffff",
-          "type": "mini_forest",
-          "area_ha": 0.1257537528179662,
-          "cost_p50_inr": 1084602.1866294965,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 72.9572897902491,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.478309,
-          "lng": 73.850419
-        },
-        {
           "site_id": "8960885a507ffff:mini_forest",
           "h3": "8960885a507ffff",
           "type": "mini_forest",
@@ -877,7 +853,7 @@
         },
         "objective_norm": 3.413423049942846
       },
-      "gain_vs_top_need_pct": 46.79226320203009
+      "gain_vs_top_need_pct": 48.0196707676479
     },
     {
       "preset": "balanced",
@@ -885,7 +861,7 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.4559243319028483,
+        "gap": 0.4526857264735832,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -895,24 +871,24 @@
         "pocket_park": 24
       },
       "cost_pv_inr": {
-        "p10": 161032108.9064449,
-        "p50": 170946229.91764885,
-        "p90": 179980648.5750247
+        "p10": 160790274.65423316,
+        "p50": 170627800.13602677,
+        "p90": 180003715.54391873
       },
       "cooling_person_degrees": {
-        "p10": 16778.209762826107,
-        "p50": 18222.401709030648,
-        "p90": 19658.167494774425
+        "p10": 17375.360287160358,
+        "p50": 18812.985650671628,
+        "p90": 20322.68424318873
       },
       "carbon_t_co2e": {
         "p10": 842.2394441332465,
         "p50": 984.6132258963773,
         "p90": 1138.9269428564196
       },
-      "people_newly_served": 172496.02799224854,
-      "prob_within_budget": 0.417,
-      "high_need_share_of_spend": 0.7814463053093197,
-      "objective_norm": 9.213723740684589,
+      "people_newly_served": 171301.5035018921,
+      "prob_within_budget": 0.432,
+      "high_need_share_of_spend": 0.8029371980910264,
+      "objective_norm": 9.263563468062028,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -952,6 +928,19 @@
           "high_need": true,
           "lat": 18.658059,
           "lng": 73.790371
+        },
+        {
+          "site_id": "896088414cbffff:pocket_park",
+          "h3": "896088414cbffff",
+          "type": "pocket_park",
+          "area_ha": 0.5419069069069068,
+          "cost_p50_inr": 3537702.1990325646,
+          "cooling_person_degrees_p50": 586.6201985996928,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5251.697418212891,
+          "high_need": true,
+          "lat": 18.655381,
+          "lng": 73.819606
         },
         {
           "site_id": "89608841563ffff:pocket_park",
@@ -1110,19 +1099,6 @@
           "lng": 73.871126
         },
         {
-          "site_id": "89608850993ffff:pocket_park",
-          "h3": "89608850993ffff",
-          "type": "pocket_park",
-          "area_ha": 0.5623975535168194,
-          "cost_p50_inr": 3699456.7441796022,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 6446.221908569336,
-          "high_need": false,
-          "lat": 18.498897,
-          "lng": 73.808403
-        },
-        {
           "site_id": "89608850c77ffff:pocket_park",
           "h3": "89608850c77ffff",
           "type": "pocket_park",
@@ -1273,7 +1249,7 @@
         },
         "objective_norm": 5.742292631355182
       },
-      "gain_vs_top_need_pct": 60.453747870215174
+      "gain_vs_top_need_pct": 61.32168913648389
     },
     {
       "preset": "balanced",
@@ -1716,7 +1692,7 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.3046315776835508,
+        "gap": 0.30445424511595054,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -1726,24 +1702,24 @@
         "pocket_park": 37
       },
       "cost_pv_inr": {
-        "p10": 331073479.6810404,
-        "p50": 342865248.3933548,
-        "p90": 353867112.1154176
+        "p10": 331326802.59788734,
+        "p50": 342737830.7888974,
+        "p90": 353553361.70433694
       },
       "cooling_person_degrees": {
-        "p10": 21532.128231280934,
-        "p50": 23356.96598874386,
-        "p90": 25366.41137403815
+        "p10": 22139.227273715827,
+        "p50": 23917.421910239074,
+        "p90": 25963.959160691815
       },
       "carbon_t_co2e": {
         "p10": 9036.131656977546,
         "p50": 9488.175068795268,
         "p90": 9940.972138222336
       },
-      "people_newly_served": 246083.96486663818,
-      "prob_within_budget": 0.302,
-      "high_need_share_of_spend": 0.7586775348572511,
-      "objective_norm": 17.375135345451014,
+      "people_newly_served": 242775.9259033203,
+      "prob_within_budget": 0.307,
+      "high_need_share_of_spend": 0.7688819114795061,
+      "objective_norm": 17.379567719053732,
       "sites": [
         {
           "site_id": "8960884026fffff:pocket_park",
@@ -1770,19 +1746,6 @@
           "high_need": true,
           "lat": 18.658059,
           "lng": 73.790371
-        },
-        {
-          "site_id": "896088411c7ffff:pocket_park",
-          "h3": "896088411c7ffff",
-          "type": "pocket_park",
-          "area_ha": 0.73863683127572,
-          "cost_p50_inr": 4746765.144227512,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7031.181991577148,
-          "high_need": true,
-          "lat": 18.656492,
-          "lng": 73.779253
         },
         {
           "site_id": "896088414cbffff:pocket_park",
@@ -1941,17 +1904,17 @@
           "lng": 73.867531
         },
         {
-          "site_id": "8960885038bffff:pocket_park",
-          "h3": "8960885038bffff",
+          "site_id": "896088503d7ffff:pocket_park",
+          "h3": "896088503d7ffff",
           "type": "pocket_park",
-          "area_ha": 0.5629683995922528,
-          "cost_p50_inr": 3670123.026782831,
-          "cooling_person_degrees_p50": -0.0,
+          "area_ha": 0.5328093781855249,
+          "cost_p50_inr": 3486838.502072109,
+          "cooling_person_degrees_p50": 445.03976162113815,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7911.74951171875,
+          "people_newly_served_marginal": 5171.670852661133,
           "high_need": true,
-          "lat": 18.52843,
-          "lng": 73.868195
+          "lat": 18.529596,
+          "lng": 73.871126
         },
         {
           "site_id": "89608850433ffff:pocket_park",
@@ -2019,30 +1982,30 @@
           "lng": 73.838291
         },
         {
-          "site_id": "896088514b3ffff:pocket_park",
-          "h3": "896088514b3ffff",
+          "site_id": "89608851487ffff:pocket_park",
+          "h3": "89608851487ffff",
           "type": "pocket_park",
-          "area_ha": 0.5280781893004114,
-          "cost_p50_inr": 3411251.1084431605,
-          "cooling_person_degrees_p50": 317.3052142504679,
+          "area_ha": 0.7044240570846073,
+          "cost_p50_inr": 4520416.6294063665,
+          "cooling_person_degrees_p50": 853.4636815870839,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5144.052696228027,
-          "high_need": false,
-          "lat": 18.547472,
-          "lng": 73.923312
+          "people_newly_served_marginal": 5063.679473876953,
+          "high_need": true,
+          "lat": 18.548637,
+          "lng": 73.926246
         },
         {
-          "site_id": "896088514dbffff:pocket_park",
-          "h3": "896088514dbffff",
+          "site_id": "896088514d3ffff:pocket_park",
+          "h3": "896088514d3ffff",
           "type": "pocket_park",
-          "area_ha": 0.8957155963302752,
-          "cost_p50_inr": 5903080.871714666,
-          "cooling_person_degrees_p50": 793.8774595293613,
+          "area_ha": 0.8453944954128436,
+          "cost_p50_inr": 5556836.245402148,
+          "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7299.573715209961,
+          "people_newly_served_marginal": 7955.125457763672,
           "high_need": true,
-          "lat": 18.558352,
-          "lng": 73.936249
+          "lat": 18.555243,
+          "lng": 73.935649
         },
         {
           "site_id": "8960885154bffff:pocket_park",
@@ -2186,6 +2149,19 @@
           "high_need": true,
           "lat": 18.484136,
           "lng": 73.800155
+        },
+        {
+          "site_id": "896088572bbffff:pocket_park",
+          "h3": "896088572bbffff",
+          "type": "pocket_park",
+          "area_ha": 0.6527166156982669,
+          "cost_p50_inr": 4257814.43329178,
+          "cooling_person_degrees_p50": 573.9690579895612,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5888.043167114258,
+          "high_need": true,
+          "lat": 18.479863,
+          "lng": 73.79663
         },
         {
           "site_id": "89608857653ffff:pocket_park",
@@ -2481,7 +2457,7 @@
         },
         "objective_norm": 10.015143167916552
       },
-      "gain_vs_top_need_pct": 73.48863669879579
+      "gain_vs_top_need_pct": 73.53289341613275
     },
     {
       "preset": "balanced",
@@ -2489,47 +2465,47 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.3587076516163405,
+        "gap": 0.3517957955812564,
         "prefiltered": true,
         "candidates": 3000
       },
       "n_sites": 50,
       "by_type": {
-        "mini_forest": 25,
-        "pocket_park": 25
+        "mini_forest": 24,
+        "pocket_park": 26
       },
       "cost_pv_inr": {
-        "p10": 333123090.87034214,
-        "p50": 343868746.5364124,
-        "p90": 355287154.3734073
+        "p10": 332780940.5902385,
+        "p50": 343678338.10547507,
+        "p90": 355116646.9887674
       },
       "cooling_person_degrees": {
-        "p10": 17479.618767910124,
-        "p50": 19203.10833045871,
-        "p90": 20692.497109534703
+        "p10": 17648.52414104972,
+        "p50": 19311.273599557673,
+        "p90": 20944.552827441144
       },
       "carbon_t_co2e": {
-        "p10": 12316.56472030131,
-        "p50": 12906.195502255789,
-        "p90": 13446.996558460964
+        "p10": 12248.175666330173,
+        "p50": 12826.800388004958,
+        "p90": 13369.22658993702
       },
-      "people_newly_served": 168290.5285873413,
-      "prob_within_budget": 0.248,
-      "high_need_share_of_spend": 0.9429142992264248,
-      "objective_norm": 16.049883072618155,
+      "people_newly_served": 174293.51836395264,
+      "prob_within_budget": 0.257,
+      "high_need_share_of_spend": 0.924205097632367,
+      "objective_norm": 16.222867179960993,
       "sites": [
         {
-          "site_id": "89608840203ffff:pocket_park",
-          "h3": "89608840203ffff",
+          "site_id": "8960884026fffff:pocket_park",
+          "h3": "8960884026fffff",
           "type": "pocket_park",
-          "area_ha": 0.6917584097859325,
-          "cost_p50_inr": 4550410.338766828,
-          "cooling_person_degrees_p50": -0.0,
+          "area_ha": 0.5111957186544341,
+          "cost_p50_inr": 3351437.0110907154,
+          "cooling_person_degrees_p50": 333.6583467057006,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7135.971328735352,
-          "high_need": true,
-          "lat": 18.635524,
-          "lng": 73.76981
+          "people_newly_served_marginal": 5194.093505859375,
+          "high_need": false,
+          "lat": 18.64444,
+          "lng": 73.763417
         },
         {
           "site_id": "89608840277ffff:pocket_park",
@@ -2753,30 +2729,17 @@
           "lng": 73.798484
         },
         {
-          "site_id": "89608851417ffff:pocket_park",
-          "h3": "89608851417ffff",
+          "site_id": "89608850eb7ffff:pocket_park",
+          "h3": "89608850eb7ffff",
           "type": "pocket_park",
-          "area_ha": 0.9444475308641972,
-          "cost_p50_inr": 6212092.209717403,
-          "cooling_person_degrees_p50": 590.0497598081183,
+          "area_ha": 0.5177414141414141,
+          "cost_p50_inr": 3416289.730479732,
+          "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5230.040176391602,
-          "high_need": true,
-          "lat": 18.553689,
-          "lng": 73.924513
-        },
-        {
-          "site_id": "89608851487ffff:pocket_park",
-          "h3": "89608851487ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7044240570846073,
-          "cost_p50_inr": 4520416.6294063665,
-          "cooling_person_degrees_p50": 853.4636815870839,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5063.679473876953,
-          "high_need": true,
-          "lat": 18.548637,
-          "lng": 73.926246
+          "people_newly_served_marginal": 6885.823577880859,
+          "high_need": false,
+          "lat": 18.513664,
+          "lng": 73.838291
         },
         {
           "site_id": "896088514dbffff:pocket_park",
@@ -2831,6 +2794,19 @@
           "lng": 73.925045
         },
         {
+          "site_id": "896088572bbffff:pocket_park",
+          "h3": "896088572bbffff",
+          "type": "pocket_park",
+          "area_ha": 0.6527166156982669,
+          "cost_p50_inr": 4257814.43329178,
+          "cooling_person_degrees_p50": 573.9690579895612,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5888.043167114258,
+          "high_need": true,
+          "lat": 18.479863,
+          "lng": 73.79663
+        },
+        {
           "site_id": "896088c9b23ffff:pocket_park",
           "h3": "896088c9b23ffff",
           "type": "pocket_park",
@@ -2844,17 +2820,17 @@
           "lng": 73.941176
         },
         {
-          "site_id": "896088410b3ffff:mini_forest",
-          "h3": "896088410b3ffff",
-          "type": "mini_forest",
-          "area_ha": 0.10121399176954732,
-          "cost_p50_inr": 880204.4648029192,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 58.72030347315226,
-          "people_newly_served_marginal": 0.0,
+          "site_id": "896088c9b8bffff:pocket_park",
+          "h3": "896088c9b8bffff",
+          "type": "pocket_park",
+          "area_ha": 0.8408108108108105,
+          "cost_p50_inr": 5444814.052102548,
+          "cooling_person_degrees_p50": 632.9482924432563,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5464.720504760742,
           "high_need": true,
-          "lat": 18.656122,
-          "lng": 73.792702
+          "lat": 18.482156,
+          "lng": 73.954045
         },
         {
           "site_id": "89608843167ffff:mini_forest",
@@ -2881,19 +2857,6 @@
           "high_need": true,
           "lat": 18.602973,
           "lng": 73.817624
-        },
-        {
-          "site_id": "89608850d73ffff:mini_forest",
-          "h3": "89608850d73ffff",
-          "type": "mini_forest",
-          "area_ha": 0.14593259994408792,
-          "cost_p50_inr": 1263723.1709592654,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 84.66424854435213,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.499287,
-          "lng": 73.81659
         },
         {
           "site_id": "89608852367ffff:mini_forest",
@@ -3024,6 +2987,19 @@
           "high_need": true,
           "lat": 18.648026,
           "lng": 73.837128
+        },
+        {
+          "site_id": "8960885a807ffff:mini_forest",
+          "h3": "8960885a807ffff",
+          "type": "mini_forest",
+          "area_ha": 0.10235721703011423,
+          "cost_p50_inr": 891131.874460289,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 59.38355697264383,
+          "people_newly_served_marginal": 0.0,
+          "high_need": false,
+          "lat": 18.618163,
+          "lng": 73.877381
         },
         {
           "site_id": "8960885a823ffff:mini_forest",
@@ -3189,7 +3165,7 @@
         },
         "objective_norm": 10.015143167916552
       },
-      "gain_vs_top_need_pct": 60.2561521440238
+      "gain_vs_top_need_pct": 61.983377650864206
     },
     {
       "preset": "balanced",
@@ -3197,34 +3173,34 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.1805251526008859,
+        "gap": 0.18026649003564799,
         "prefiltered": true,
         "candidates": 3000
       },
       "n_sites": 105,
       "by_type": {
-        "mini_forest": 20,
-        "pocket_park": 85
+        "mini_forest": 19,
+        "pocket_park": 86
       },
       "cost_pv_inr": {
-        "p10": 665345863.0823102,
-        "p50": 683861976.2014219,
-        "p90": 700816265.9781643
+        "p10": 665383436.7149127,
+        "p50": 684255866.1511302,
+        "p90": 701248757.4610654
       },
       "cooling_person_degrees": {
-        "p10": 57676.61278889721,
-        "p50": 60465.58751356724,
-        "p90": 63286.01345110075
+        "p10": 58858.48043323762,
+        "p50": 61680.47240263726,
+        "p90": 64650.74779782913
       },
       "carbon_t_co2e": {
-        "p10": 9525.883907647285,
-        "p50": 9973.864680003095,
-        "p90": 10428.817584452765
+        "p10": 8970.949881885606,
+        "p50": 9400.962269913987,
+        "p90": 9846.998170814859
       },
-      "people_newly_served": 537126.2705383301,
-      "prob_within_budget": 0.299,
-      "high_need_share_of_spend": 0.7748136666704135,
-      "objective_norm": 33.09737216020461,
+      "people_newly_served": 540900.0293579102,
+      "prob_within_budget": 0.309,
+      "high_need_share_of_spend": 0.760501033235616,
+      "objective_norm": 33.10782132464262,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -3329,19 +3305,6 @@
           "high_need": false,
           "lat": 18.650281,
           "lng": 73.778058
-        },
-        {
-          "site_id": "896088411c7ffff:pocket_park",
-          "h3": "896088411c7ffff",
-          "type": "pocket_park",
-          "area_ha": 0.73863683127572,
-          "cost_p50_inr": 4746765.144227512,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 4339.139984130859,
-          "high_need": true,
-          "lat": 18.656492,
-          "lng": 73.779253
         },
         {
           "site_id": "896088414cbffff:pocket_park",
@@ -3565,19 +3528,6 @@
           "lng": 73.876324
         },
         {
-          "site_id": "896088500b7ffff:pocket_park",
-          "h3": "896088500b7ffff",
-          "type": "pocket_park",
-          "area_ha": 1.7899796126401628,
-          "cost_p50_inr": 11620131.740096547,
-          "cooling_person_degrees_p50": 1335.9030781135198,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 9351.099395751953,
-          "high_need": true,
-          "lat": 18.508226,
-          "lng": 73.875126
-        },
-        {
           "site_id": "896088500bbffff:pocket_park",
           "h3": "896088500bbffff",
           "type": "pocket_park",
@@ -3669,6 +3619,19 @@
           "lng": 73.852343
         },
         {
+          "site_id": "89608850173ffff:pocket_park",
+          "h3": "89608850173ffff",
+          "type": "pocket_park",
+          "area_ha": 2.0,
+          "cost_p50_inr": 13223997.099776223,
+          "cooling_person_degrees_p50": 2197.070167525494,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 3174.9901123046875,
+          "high_need": true,
+          "lat": 18.515608,
+          "lng": 73.857605
+        },
+        {
           "site_id": "896088501bbffff:pocket_park",
           "h3": "896088501bbffff",
           "type": "pocket_park",
@@ -3747,6 +3710,19 @@
           "lng": 73.868664
         },
         {
+          "site_id": "8960885057bffff:pocket_park",
+          "h3": "8960885057bffff",
+          "type": "pocket_park",
+          "area_ha": 1.1966717635066257,
+          "cost_p50_inr": 7767017.046172581,
+          "cooling_person_degrees_p50": 1085.969702722026,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8616.221618652344,
+          "high_need": true,
+          "lat": 18.505118,
+          "lng": 73.874527
+        },
+        {
           "site_id": "896088505cbffff:pocket_park",
           "h3": "896088505cbffff",
           "type": "pocket_park",
@@ -3786,6 +3762,19 @@
           "lng": 73.910911
         },
         {
+          "site_id": "896088506dbffff:pocket_park",
+          "h3": "896088506dbffff",
+          "type": "pocket_park",
+          "area_ha": 0.5030581039755351,
+          "cost_p50_inr": 3307856.8892155876,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 3813.8251876831055,
+          "high_need": false,
+          "lat": 18.52843,
+          "lng": 73.911511
+        },
+        {
           "site_id": "89608850917ffff:pocket_park",
           "h3": "89608850917ffff",
           "type": "pocket_park",
@@ -3823,6 +3812,19 @@
           "high_need": false,
           "lat": 18.498897,
           "lng": 73.808403
+        },
+        {
+          "site_id": "89608850c03ffff:pocket_park",
+          "h3": "89608850c03ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8629777115821934,
+          "cost_p50_inr": 5650862.163304394,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7555.046905517578,
+          "high_need": true,
+          "lat": 18.502398,
+          "lng": 73.838827
         },
         {
           "site_id": "89608850c2bffff:pocket_park",
@@ -3927,19 +3929,6 @@
           "high_need": true,
           "lat": 18.571563,
           "lng": 73.911712
-        },
-        {
-          "site_id": "896088513a7ffff:pocket_park",
-          "h3": "896088513a7ffff",
-          "type": "pocket_park",
-          "area_ha": 0.5180040404040402,
-          "cost_p50_inr": 3384218.2311277846,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 4569.837242126465,
-          "high_need": false,
-          "lat": 18.575441,
-          "lng": 73.885382
         },
         {
           "site_id": "89608851487ffff:pocket_park",
@@ -4083,19 +4072,6 @@
           "high_need": true,
           "lat": 18.468206,
           "lng": 73.853883
-        },
-        {
-          "site_id": "896088528abffff:pocket_park",
-          "h3": "896088528abffff",
-          "type": "pocket_park",
-          "area_ha": 0.6534454638124361,
-          "cost_p50_inr": 4285683.000198679,
-          "cooling_person_degrees_p50": 224.71904580903652,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 4678.819320678711,
-          "high_need": true,
-          "lat": 18.462767,
-          "lng": 73.847425
         },
         {
           "site_id": "896088528c7ffff:pocket_park",
@@ -4254,6 +4230,19 @@
           "lng": 73.939511
         },
         {
+          "site_id": "89608853567ffff:pocket_park",
+          "h3": "89608853567ffff",
+          "type": "pocket_park",
+          "area_ha": 0.7314814814814812,
+          "cost_p50_inr": 4791738.394737478,
+          "cooling_person_degrees_p50": 535.915853133215,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4142.027420043945,
+          "high_need": false,
+          "lat": 18.505496,
+          "lng": 73.926043
+        },
+        {
           "site_id": "89608857213ffff:pocket_park",
           "h3": "89608857213ffff",
           "type": "pocket_park",
@@ -4319,17 +4308,17 @@
           "lng": 73.940575
         },
         {
-          "site_id": "896088c9bc7ffff:pocket_park",
-          "h3": "896088c9bc7ffff",
+          "site_id": "896088c9b8bffff:pocket_park",
+          "h3": "896088c9b8bffff",
           "type": "pocket_park",
-          "area_ha": 1.0979999999999996,
-          "cost_p50_inr": 7217492.940651648,
-          "cooling_person_degrees_p50": 853.1484969131562,
+          "area_ha": 0.8408108108108105,
+          "cost_p50_inr": 5444814.052102548,
+          "cooling_person_degrees_p50": 632.9482924432563,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 6054.176986694336,
+          "people_newly_served_marginal": 5464.720504760742,
           "high_need": true,
-          "lat": 18.485266,
-          "lng": 73.954645
+          "lat": 18.482156,
+          "lng": 73.954045
         },
         {
           "site_id": "8960884020bffff:mini_forest",
@@ -4423,19 +4412,6 @@
           "lng": 73.864065
         },
         {
-          "site_id": "89608850173ffff:mini_forest",
-          "h3": "89608850173ffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8714821.986271765,
-          "cooling_person_degrees_p50": 505.65710771615727,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.515608,
-          "lng": 73.857605
-        },
-        {
           "site_id": "896088506c3ffff:mini_forest",
           "h3": "896088506c3ffff",
           "type": "mini_forest",
@@ -4447,19 +4423,6 @@
           "high_need": true,
           "lat": 18.527265,
           "lng": 73.908578
-        },
-        {
-          "site_id": "89608851457ffff:mini_forest",
-          "h3": "89608851457ffff",
-          "type": "mini_forest",
-          "area_ha": 0.7819619341563784,
-          "cost_p50_inr": 6759323.758278213,
-          "cooling_person_degrees_p50": 342.01897005887935,
-          "carbon_t_co2e_p50": 453.662989428018,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.561073,
-          "lng": 73.928648
         },
         {
           "site_id": "89608851483ffff:mini_forest",
@@ -4501,6 +4464,19 @@
           "lng": 73.884323
         },
         {
+          "site_id": "8960885289bffff:mini_forest",
+          "h3": "8960885289bffff",
+          "type": "mini_forest",
+          "area_ha": 0.5935811685079462,
+          "cost_p50_inr": 5179138.679758033,
+          "cooling_person_degrees_p50": 289.80512437618944,
+          "carbon_t_co2e_p50": 344.37201558156494,
+          "people_newly_served_marginal": 0.0,
+          "high_need": false,
+          "lat": 18.46121,
+          "lng": 73.857947
+        },
+        {
           "site_id": "896088528c3ffff:mini_forest",
           "h3": "896088528c3ffff",
           "type": "mini_forest",
@@ -4525,6 +4501,19 @@
           "high_need": false,
           "lat": 18.464319,
           "lng": 73.858546
+        },
+        {
+          "site_id": "89608852937ffff:mini_forest",
+          "h3": "89608852937ffff",
+          "type": "mini_forest",
+          "area_ha": 1.0,
+          "cost_p50_inr": 8589258.662512317,
+          "cooling_person_degrees_p50": 456.7862746192974,
+          "carbon_t_co2e_p50": 580.1599408000001,
+          "people_newly_served_marginal": 0.0,
+          "high_need": true,
+          "lat": 18.455389,
+          "lng": 73.821662
         },
         {
           "site_id": "8960885293bffff:mini_forest",
@@ -4577,19 +4566,6 @@
           "high_need": true,
           "lat": 18.485663,
           "lng": 73.941176
-        },
-        {
-          "site_id": "896088c9b8bffff:mini_forest",
-          "h3": "896088c9b8bffff",
-          "type": "mini_forest",
-          "area_ha": 0.8408108108108105,
-          "cost_p50_inr": 7249409.6257677525,
-          "cooling_person_degrees_p50": 510.6197370029172,
-          "carbon_t_co2e_p50": 487.80475022399986,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.482156,
-          "lng": 73.954045
         }
       ],
       "baseline_top_need": {
@@ -4612,7 +4588,7 @@
         },
         "objective_norm": 17.12065903256228
       },
-      "gain_vs_top_need_pct": 93.31833019544254
+      "gain_vs_top_need_pct": 93.3793626850105
     },
     {
       "preset": "balanced",
@@ -4620,7 +4596,7 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.20999150660464624,
+        "gap": 0.2091819385343748,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -4630,24 +4606,24 @@
         "pocket_park": 56
       },
       "cost_pv_inr": {
-        "p10": 669010906.6346054,
-        "p50": 686032914.8981898,
-        "p90": 703902547.0013685
+        "p10": 669791685.4382035,
+        "p50": 686485061.8170824,
+        "p90": 704499131.1166495
       },
       "cooling_person_degrees": {
-        "p10": 46041.073135563645,
-        "p50": 48589.45133678781,
-        "p90": 51229.53348305206
+        "p10": 46305.15121396748,
+        "p50": 48897.78570826323,
+        "p90": 51493.37841686312
       },
       "carbon_t_co2e": {
         "p10": 20599.924440989376,
         "p50": 21271.376270817207,
         "p90": 21948.56050915631
       },
-      "people_newly_served": 363354.66971588135,
-      "prob_within_budget": 0.227,
-      "high_need_share_of_spend": 0.8311208127368198,
-      "objective_norm": 31.960685804411,
+      "people_newly_served": 362617.0128555298,
+      "prob_within_budget": 0.215,
+      "high_need_share_of_spend": 0.821810935850363,
+      "objective_norm": 31.99343614961265,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -4674,19 +4650,6 @@
           "high_need": false,
           "lat": 18.64444,
           "lng": 73.763417
-        },
-        {
-          "site_id": "89608840457ffff:pocket_park",
-          "h3": "89608840457ffff",
-          "type": "pocket_park",
-          "area_ha": 0.8945454545454543,
-          "cost_p50_inr": 5867868.56283865,
-          "cooling_person_degrees_p50": 755.8018708567743,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5955.113983154297,
-          "high_need": true,
-          "lat": 18.604495,
-          "lng": 73.785466
         },
         {
           "site_id": "896088410a3ffff:pocket_park",
@@ -5220,6 +5183,19 @@
           "high_need": true,
           "lat": 18.467428,
           "lng": 73.859145
+        },
+        {
+          "site_id": "89608852c4fffff:pocket_park",
+          "h3": "89608852c4fffff",
+          "type": "pocket_park",
+          "area_ha": 0.9830727960101905,
+          "cost_p50_inr": 6523215.148107969,
+          "cooling_person_degrees_p50": 1130.8062138259659,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5217.457122802734,
+          "high_need": false,
+          "lat": 18.462761,
+          "lng": 73.869069
         },
         {
           "site_id": "89608852e7bffff:pocket_park",
@@ -5983,7 +5959,7 @@
         },
         "objective_norm": 17.12065903256228
       },
-      "gain_vs_top_need_pct": 86.6790626670623
+      "gain_vs_top_need_pct": 86.87035404865783
     },
     {
       "preset": "balanced",
@@ -11520,7 +11496,7 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.8201011714507201,
+        "gap": 0.81868716754661,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -11530,24 +11506,24 @@
         "pocket_park": 11
       },
       "cost_pv_inr": {
-        "p10": 77147914.61284006,
-        "p50": 84462274.0358839,
-        "p90": 91862056.11029984
+        "p10": 77333353.28123924,
+        "p50": 84995637.91855359,
+        "p90": 92833228.12297373
       },
       "cooling_person_degrees": {
-        "p10": 6676.591056086721,
-        "p50": 7654.768739753677,
-        "p90": 8715.844431803536
+        "p10": 6870.3099908836875,
+        "p50": 7907.569652748336,
+        "p90": 8943.098251332995
       },
       "carbon_t_co2e": {
         "p10": 107.3964494021391,
         "p50": 135.00759245556793,
         "p90": 163.28342625969248
       },
-      "people_newly_served": 64925.546379089355,
-      "prob_within_budget": 0.504,
-      "high_need_share_of_spend": 0.9755356351397811,
-      "objective_norm": 3.4712536204174076,
+      "people_newly_served": 66719.5671005249,
+      "prob_within_budget": 0.479,
+      "high_need_share_of_spend": 0.9756303438012343,
+      "objective_norm": 3.498536941894554,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -11589,19 +11565,6 @@
           "lng": 73.878657
         },
         {
-          "site_id": "896088501c7ffff:pocket_park",
-          "h3": "896088501c7ffff",
-          "type": "pocket_park",
-          "area_ha": 0.8977617170646822,
-          "cost_p50_inr": 5903647.460273495,
-          "cooling_person_degrees_p50": 880.794801454049,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8573.271423339844,
-          "high_need": true,
-          "lat": 18.509781,
-          "lng": 73.8646
-        },
-        {
           "site_id": "896088503d7ffff:pocket_park",
           "h3": "896088503d7ffff",
           "type": "pocket_park",
@@ -11615,17 +11578,17 @@
           "lng": 73.871126
         },
         {
-          "site_id": "89608851487ffff:pocket_park",
-          "h3": "89608851487ffff",
+          "site_id": "896088528c3ffff:pocket_park",
+          "h3": "896088528c3ffff",
           "type": "pocket_park",
-          "area_ha": 0.7044240570846073,
-          "cost_p50_inr": 4520416.6294063665,
-          "cooling_person_degrees_p50": 853.4636815870839,
+          "area_ha": 0.6636330275229356,
+          "cost_p50_inr": 4413723.308962138,
+          "cooling_person_degrees_p50": 570.5877060588033,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5063.679473876953,
+          "people_newly_served_marginal": 8482.862533569336,
           "high_need": true,
-          "lat": 18.548637,
-          "lng": 73.926246
+          "lat": 18.467428,
+          "lng": 73.859145
         },
         {
           "site_id": "89608852913ffff:pocket_park",
@@ -11680,6 +11643,19 @@
           "lng": 73.835708
         },
         {
+          "site_id": "89608853553ffff:pocket_park",
+          "h3": "89608853553ffff",
+          "type": "pocket_park",
+          "area_ha": 0.9887887887887886,
+          "cost_p50_inr": 6431518.782774932,
+          "cooling_person_degrees_p50": 1127.119369681531,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6948.109085083008,
+          "high_need": true,
+          "lat": 18.505102,
+          "lng": 73.939511
+        },
+        {
           "site_id": "8960885a533ffff:pocket_park",
           "h3": "8960885a533ffff",
           "type": "pocket_park",
@@ -11726,7 +11702,7 @@
         },
         "objective_norm": 2.5114140170413974
       },
-      "gain_vs_top_need_pct": 38.2190907935905
+      "gain_vs_top_need_pct": 39.305463701124395
     },
     {
       "preset": "heat_first",
@@ -11734,34 +11710,34 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.6226642911114827,
+        "gap": 0.6196282493975752,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 31,
+      "n_sites": 33,
       "by_type": {
-        "mini_forest": 3,
-        "pocket_park": 28
+        "mini_forest": 4,
+        "pocket_park": 29
       },
       "cost_pv_inr": {
-        "p10": 161475470.37672505,
-        "p50": 170453111.14669818,
-        "p90": 179327954.31835613
+        "p10": 161849963.56598553,
+        "p50": 170588518.75001907,
+        "p90": 179383278.29590723
       },
       "cooling_person_degrees": {
-        "p10": 17620.04481397884,
-        "p50": 19219.332049905952,
-        "p90": 20992.23812484229
+        "p10": 17758.327016231022,
+        "p50": 19397.465124645372,
+        "p90": 21118.2438841866
       },
       "carbon_t_co2e": {
-        "p10": 699.863921592282,
-        "p50": 807.9003506628925,
-        "p90": 906.6360624515023
+        "p10": 520.6598950918959,
+        "p50": 598.957438247946,
+        "p90": 684.5347260154979
       },
-      "people_newly_served": 163461.7116470337,
-      "prob_within_budget": 0.426,
-      "high_need_share_of_spend": 0.8041455343422084,
-      "objective_norm": 8.70470163891283,
+      "people_newly_served": 165623.74893188477,
+      "prob_within_budget": 0.411,
+      "high_need_share_of_spend": 0.805775703765584,
+      "objective_norm": 8.774738322864103,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -12050,19 +12026,6 @@
           "lng": 73.856343
         },
         {
-          "site_id": "89608852ad7ffff:pocket_park",
-          "h3": "89608852ad7ffff",
-          "type": "pocket_park",
-          "area_ha": 0.9539259259259253,
-          "cost_p50_inr": 6189907.211378619,
-          "cooling_person_degrees_p50": 425.8424716159832,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7646.03385925293,
-          "high_need": true,
-          "lat": 18.486079,
-          "lng": 73.862738
-        },
-        {
           "site_id": "89608852c4fffff:pocket_park",
           "h3": "89608852c4fffff",
           "type": "pocket_park",
@@ -12115,6 +12078,19 @@
           "lng": 73.939511
         },
         {
+          "site_id": "89608853567ffff:pocket_park",
+          "h3": "89608853567ffff",
+          "type": "pocket_park",
+          "area_ha": 0.7314814814814812,
+          "cost_p50_inr": 4791738.394737478,
+          "cooling_person_degrees_p50": 535.915853133215,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4142.027420043945,
+          "high_need": false,
+          "lat": 18.505496,
+          "lng": 73.926043
+        },
+        {
           "site_id": "89608857653ffff:pocket_park",
           "h3": "89608857653ffff",
           "type": "pocket_park",
@@ -12128,17 +12104,30 @@
           "lng": 73.820591
         },
         {
-          "site_id": "8960885289bffff:mini_forest",
-          "h3": "8960885289bffff",
+          "site_id": "896088c9b23ffff:pocket_park",
+          "h3": "896088c9b23ffff",
+          "type": "pocket_park",
+          "area_ha": 0.7049235474006113,
+          "cost_p50_inr": 4618671.715365406,
+          "cooling_person_degrees_p50": 537.0274549358029,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5666.043724060059,
+          "high_need": true,
+          "lat": 18.485663,
+          "lng": 73.941176
+        },
+        {
+          "site_id": "89608851223ffff:mini_forest",
+          "h3": "89608851223ffff",
           "type": "mini_forest",
-          "area_ha": 0.5935811685079462,
-          "cost_p50_inr": 5179138.679758033,
-          "cooling_person_degrees_p50": 289.80512437618944,
-          "carbon_t_co2e_p50": 344.37201558156494,
+          "area_ha": 0.12067278287461773,
+          "cost_p50_inr": 1041302.4847751711,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 70.00951456870949,
           "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.46121,
-          "lng": 73.857947
+          "high_need": true,
+          "lat": 18.591764,
+          "lng": 73.904779
         },
         {
           "site_id": "896088528c3ffff:mini_forest",
@@ -12165,6 +12154,19 @@
           "high_need": true,
           "lat": 18.456929,
           "lng": 73.876064
+        },
+        {
+          "site_id": "8960885a517ffff:mini_forest",
+          "h3": "8960885a517ffff",
+          "type": "mini_forest",
+          "area_ha": 0.11067278287461774,
+          "cost_p50_inr": 956922.4689882179,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 64.20791516070949,
+          "people_newly_served_marginal": 0.0,
+          "high_need": true,
+          "lat": 18.597211,
+          "lng": 73.932919
         }
       ],
       "baseline_top_need": {
@@ -12187,7 +12189,7 @@
         },
         "objective_norm": 5.130924183799247
       },
-      "gain_vs_top_need_pct": 69.65172992416625
+      "gain_vs_top_need_pct": 71.01672152104877
     },
     {
       "preset": "heat_first",
@@ -12643,7 +12645,7 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.5482927956896833,
+        "gap": 0.5475292436853533,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -12653,24 +12655,24 @@
         "pocket_park": 43
       },
       "cost_pv_inr": {
-        "p10": 330084293.03647435,
-        "p50": 342679197.4363198,
-        "p90": 354218512.98991746
+        "p10": 330604589.69451445,
+        "p50": 342482676.8571001,
+        "p90": 353852739.85188323
       },
       "cooling_person_degrees": {
-        "p10": 23597.97084518502,
-        "p50": 25524.764943223418,
-        "p90": 27443.762842703763
+        "p10": 23774.464746262136,
+        "p50": 25721.141309526036,
+        "p90": 27674.488108089237
       },
       "carbon_t_co2e": {
         "p10": 5662.584165206038,
         "p50": 6001.181737715114,
         "p90": 6362.534433415162
       },
-      "people_newly_served": 242477.20136260986,
-      "prob_within_budget": 0.315,
-      "high_need_share_of_spend": 0.5671884557996149,
-      "objective_norm": 13.717468954812382,
+      "people_newly_served": 242890.7883834839,
+      "prob_within_budget": 0.303,
+      "high_need_share_of_spend": 0.5673402128256304,
+      "objective_norm": 13.74062389003699,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -12725,6 +12727,19 @@
           "lng": 73.768735
         },
         {
+          "site_id": "896088414cbffff:pocket_park",
+          "h3": "896088414cbffff",
+          "type": "pocket_park",
+          "area_ha": 0.5419069069069068,
+          "cost_p50_inr": 3537702.1990325646,
+          "cooling_person_degrees_p50": 586.6201985996928,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5251.697418212891,
+          "high_need": true,
+          "lat": 18.655381,
+          "lng": 73.819606
+        },
+        {
           "site_id": "8960884156bffff:pocket_park",
           "h3": "8960884156bffff",
           "type": "pocket_park",
@@ -12777,19 +12792,6 @@
           "lng": 73.801306
         },
         {
-          "site_id": "8960884332bffff:pocket_park",
-          "h3": "8960884332bffff",
-          "type": "pocket_park",
-          "area_ha": 0.8225912334352699,
-          "cost_p50_inr": 5427056.344547469,
-          "cooling_person_degrees_p50": 738.4650448274496,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7416.809753417969,
-          "high_need": true,
-          "lat": 18.632844,
-          "lng": 73.799036
-        },
-        {
           "site_id": "89608843377ffff:pocket_park",
           "h3": "89608843377ffff",
           "type": "pocket_park",
@@ -12797,7 +12799,7 @@
           "cost_p50_inr": 8561563.921862885,
           "cooling_person_degrees_p50": 897.7321341285966,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 2909.555908203125,
+          "people_newly_served_marginal": 5445.305068969727,
           "high_need": false,
           "lat": 18.634012,
           "lng": 73.801965
@@ -12881,17 +12883,17 @@
           "lng": 73.878657
         },
         {
-          "site_id": "896088501c7ffff:pocket_park",
-          "h3": "896088501c7ffff",
+          "site_id": "8960885057bffff:pocket_park",
+          "h3": "8960885057bffff",
           "type": "pocket_park",
-          "area_ha": 0.8977617170646822,
-          "cost_p50_inr": 5903647.460273495,
-          "cooling_person_degrees_p50": 880.794801454049,
+          "area_ha": 1.1966717635066257,
+          "cost_p50_inr": 7767017.046172581,
+          "cooling_person_degrees_p50": 1085.969702722026,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8573.271423339844,
+          "people_newly_served_marginal": 8616.221618652344,
           "high_need": true,
-          "lat": 18.509781,
-          "lng": 73.8646
+          "lat": 18.505118,
+          "lng": 73.874527
         },
         {
           "site_id": "89608850917ffff:pocket_park",
@@ -13408,7 +13410,7 @@
         },
         "objective_norm": 9.535200519971102
       },
-      "gain_vs_top_need_pct": 43.86135798698395
+      "gain_vs_top_need_pct": 44.104194361280534
     },
     {
       "preset": "heat_first",
@@ -14189,34 +14191,34 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.4136488131205792,
+        "gap": 0.4124916273296313,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 113,
+      "n_sites": 112,
       "by_type": {
-        "mini_forest": 44,
-        "pocket_park": 69
+        "mini_forest": 38,
+        "pocket_park": 74
       },
       "cost_pv_inr": {
-        "p10": 667972204.7642089,
-        "p50": 685556693.7003832,
-        "p90": 700833998.5690103
+        "p10": 667400896.2556022,
+        "p50": 684630357.3035289,
+        "p90": 700259714.0006181
       },
       "cooling_person_degrees": {
-        "p10": 40907.18383524079,
-        "p50": 43305.119231181605,
-        "p90": 45764.5464893015
+        "p10": 42104.399898013566,
+        "p50": 44654.578554498854,
+        "p90": 47132.77880190228
       },
       "carbon_t_co2e": {
-        "p10": 17154.685551457405,
-        "p50": 17688.800771352187,
-        "p90": 18251.744897694316
+        "p10": 14738.914067823871,
+        "p50": 15246.095212921235,
+        "p90": 15796.640541718098
       },
-      "people_newly_served": 386682.27394866943,
-      "prob_within_budget": 0.248,
-      "high_need_share_of_spend": 0.6458483334137534,
-      "objective_norm": 25.634158108556107,
+      "people_newly_served": 414447.9701080322,
+      "prob_within_budget": 0.27,
+      "high_need_share_of_spend": 0.6761371807531272,
+      "objective_norm": 25.68475544948482,
       "sites": [
         {
           "site_id": "89608840217ffff:pocket_park",
@@ -14243,6 +14245,19 @@
           "high_need": false,
           "lat": 18.64444,
           "lng": 73.763417
+        },
+        {
+          "site_id": "89608840277ffff:pocket_park",
+          "h3": "89608840277ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8219225280326197,
+          "cost_p50_inr": 5368405.70078911,
+          "cooling_person_degrees_p50": 251.32160839910014,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5937.278839111328,
+          "high_need": true,
+          "lat": 18.639398,
+          "lng": 73.76515
         },
         {
           "site_id": "8960884027bffff:pocket_park",
@@ -14362,19 +14377,6 @@
           "lng": 73.818696
         },
         {
-          "site_id": "8960884264bffff:pocket_park",
-          "h3": "8960884264bffff",
-          "type": "pocket_park",
-          "area_ha": 1.3981728395061725,
-          "cost_p50_inr": 9088418.87848948,
-          "cooling_person_degrees_p50": 983.1441582992312,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 4136.702087402344,
-          "high_need": true,
-          "lat": 18.583561,
-          "lng": 73.819295
-        },
-        {
           "site_id": "8960884266bffff:pocket_park",
           "h3": "8960884266bffff",
           "type": "pocket_park",
@@ -14492,6 +14494,19 @@
           "lng": 73.839397
         },
         {
+          "site_id": "8960884368bffff:pocket_park",
+          "h3": "8960884368bffff",
+          "type": "pocket_park",
+          "area_ha": 0.682841997961264,
+          "cost_p50_inr": 4391390.656529822,
+          "cooling_person_degrees_p50": 395.02961148758186,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5181.158111572266,
+          "high_need": false,
+          "lat": 18.620859,
+          "lng": 73.848126
+        },
+        {
           "site_id": "89608850043ffff:pocket_park",
           "h3": "89608850043ffff",
           "type": "pocket_park",
@@ -14544,6 +14559,32 @@
           "lng": 73.878657
         },
         {
+          "site_id": "8960885011bffff:pocket_park",
+          "h3": "8960885011bffff",
+          "type": "pocket_park",
+          "area_ha": 1.4675122293050133,
+          "cost_p50_inr": 9677527.95093279,
+          "cooling_person_degrees_p50": 492.706737909497,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 9395.423217773438,
+          "high_need": true,
+          "lat": 18.511723,
+          "lng": 73.862268
+        },
+        {
+          "site_id": "89608850127ffff:pocket_park",
+          "h3": "89608850127ffff",
+          "type": "pocket_park",
+          "area_ha": 1.0655686868686867,
+          "cost_p50_inr": 6972491.060725376,
+          "cooling_person_degrees_p50": 820.2765306679706,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8267.618072509766,
+          "high_need": true,
+          "lat": 18.509003,
+          "lng": 73.848215
+        },
+        {
           "site_id": "896088501c7ffff:pocket_park",
           "h3": "896088501c7ffff",
           "type": "pocket_park",
@@ -14551,23 +14592,10 @@
           "cost_p50_inr": 5903647.460273495,
           "cooling_person_degrees_p50": 880.794801454049,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8573.271423339844,
+          "people_newly_served_marginal": 5872.595062255859,
           "high_need": true,
           "lat": 18.509781,
           "lng": 73.8646
-        },
-        {
-          "site_id": "8960885038bffff:pocket_park",
-          "h3": "8960885038bffff",
-          "type": "pocket_park",
-          "area_ha": 0.5629683995922528,
-          "cost_p50_inr": 3670123.026782831,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7911.74951171875,
-          "high_need": true,
-          "lat": 18.52843,
-          "lng": 73.868195
         },
         {
           "site_id": "896088503d7ffff:pocket_park",
@@ -14577,23 +14605,23 @@
           "cost_p50_inr": 3486838.502072109,
           "cooling_person_degrees_p50": 445.03976162113815,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 2566.610321044922,
+          "people_newly_served_marginal": 5171.670852661133,
           "high_need": true,
           "lat": 18.529596,
           "lng": 73.871126
         },
         {
-          "site_id": "89608850567ffff:pocket_park",
-          "h3": "89608850567ffff",
+          "site_id": "89608850433ffff:pocket_park",
+          "h3": "89608850433ffff",
           "type": "pocket_park",
-          "area_ha": 0.7488967335157845,
-          "cost_p50_inr": 4860338.314653834,
+          "area_ha": 0.5781252525252525,
+          "cost_p50_inr": 3782847.297253994,
           "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8200.92399597168,
-          "high_need": true,
-          "lat": 18.502787,
-          "lng": 73.868664
+          "people_newly_served_marginal": 4915.203918457031,
+          "high_need": false,
+          "lat": 18.502784,
+          "lng": 73.890318
         },
         {
           "site_id": "8960885057bffff:pocket_park",
@@ -14687,6 +14715,32 @@
           "lng": 73.809599
         },
         {
+          "site_id": "89608850dabffff:pocket_park",
+          "h3": "89608850dabffff",
+          "type": "pocket_park",
+          "area_ha": 1.4464587155963293,
+          "cost_p50_inr": 9487835.01169407,
+          "cooling_person_degrees_p50": 820.5990502715042,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7336.482849121094,
+          "high_need": true,
+          "lat": 18.489964,
+          "lng": 73.814796
+        },
+        {
+          "site_id": "89608850dafffff:pocket_park",
+          "h3": "89608850dafffff",
+          "type": "pocket_park",
+          "area_ha": 1.1544929292929291,
+          "cost_p50_inr": 7579917.690761253,
+          "cooling_person_degrees_p50": 685.2330470411689,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 3575.9570388793945,
+          "high_need": true,
+          "lat": 18.488799,
+          "lng": 73.811867
+        },
+        {
           "site_id": "89608850eb7ffff:pocket_park",
           "h3": "89608850eb7ffff",
           "type": "pocket_park",
@@ -14765,6 +14819,19 @@
           "lng": 73.923913
         },
         {
+          "site_id": "896088514d3ffff:pocket_park",
+          "h3": "896088514d3ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8453944954128436,
+          "cost_p50_inr": 5556836.245402148,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7955.125457763672,
+          "high_need": true,
+          "lat": 18.555243,
+          "lng": 73.935649
+        },
+        {
           "site_id": "896088514dbffff:pocket_park",
           "h3": "896088514dbffff",
           "type": "pocket_park",
@@ -14772,7 +14839,7 @@
           "cost_p50_inr": 5903080.871714666,
           "cooling_person_degrees_p50": 793.8774595293613,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7299.573715209961,
+          "people_newly_served_marginal": 4796.845352172852,
           "high_need": true,
           "lat": 18.558352,
           "lng": 73.936249
@@ -14830,6 +14897,19 @@
           "lng": 73.830416
         },
         {
+          "site_id": "8960885212bffff:pocket_park",
+          "h3": "8960885212bffff",
+          "type": "pocket_park",
+          "area_ha": 1.026134556574923,
+          "cost_p50_inr": 6651828.897622123,
+          "cooling_person_degrees_p50": 341.80795622927354,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6139.738235473633,
+          "high_need": true,
+          "lat": 18.464312,
+          "lng": 73.880193
+        },
+        {
           "site_id": "89608852177ffff:pocket_park",
           "h3": "89608852177ffff",
           "type": "pocket_park",
@@ -14837,7 +14917,7 @@
           "cost_p50_inr": 6445832.812819928,
           "cooling_person_degrees_p50": 562.3589437669416,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5621.610290527344,
+          "people_newly_served_marginal": 3419.0836639404297,
           "high_need": true,
           "lat": 18.465477,
           "lng": 73.883124
@@ -15051,19 +15131,6 @@
           "lng": 73.800155
         },
         {
-          "site_id": "896088572bbffff:pocket_park",
-          "h3": "896088572bbffff",
-          "type": "pocket_park",
-          "area_ha": 0.6527166156982669,
-          "cost_p50_inr": 4257814.43329178,
-          "cooling_person_degrees_p50": 573.9690579895612,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5888.043167114258,
-          "high_need": true,
-          "lat": 18.479863,
-          "lng": 73.79663
-        },
-        {
           "site_id": "8960885744bffff:pocket_park",
           "h3": "8960885744bffff",
           "type": "pocket_park",
@@ -15114,19 +15181,6 @@
           "high_need": true,
           "lat": 18.484498,
           "lng": 73.938242
-        },
-        {
-          "site_id": "896088420afffff:mini_forest",
-          "h3": "896088420afffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8715373.208921306,
-          "cooling_person_degrees_p50": 388.6363399224216,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.559466,
-          "lng": 73.787614
         },
         {
           "site_id": "8960884320bffff:mini_forest",
@@ -15192,32 +15246,6 @@
           "high_need": false,
           "lat": 18.55291,
           "lng": 73.951455
-        },
-        {
-          "site_id": "89608e24d33ffff:mini_forest",
-          "h3": "89608e24d33ffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8719068.196600828,
-          "cooling_person_degrees_p50": 195.63793808328128,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.549022,
-          "lng": 73.956124
-        },
-        {
-          "site_id": "89608e24d3bffff:mini_forest",
-          "h3": "89608e24d3bffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8670465.811298888,
-          "cooling_person_degrees_p50": 189.91692484373542,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.552131,
-          "lng": 73.956725
         },
         {
           "site_id": "89608e24d73ffff:mini_forest",
@@ -15519,32 +15547,6 @@
           "lng": 73.991745
         },
         {
-          "site_id": "89608e26827ffff:mini_forest",
-          "h3": "89608e26827ffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8653813.698930763,
-          "cooling_person_degrees_p50": 191.14877887803755,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.522576,
-          "lng": 73.983537
-        },
-        {
-          "site_id": "89608e2682bffff:mini_forest",
-          "h3": "89608e2682bffff",
-          "type": "mini_forest",
-          "area_ha": 0.1914525993883792,
-          "cost_p50_inr": 1662477.7551036477,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 111.0731287271682,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.526851,
-          "lng": 73.987075
-        },
-        {
           "site_id": "89608e2683bffff:mini_forest",
           "h3": "89608e2683bffff",
           "type": "mini_forest",
@@ -15636,19 +15638,6 @@
           "lng": 73.979399
         },
         {
-          "site_id": "89608e26a0fffff:mini_forest",
-          "h3": "89608e26a0fffff",
-          "type": "mini_forest",
-          "area_ha": 0.1932448559670782,
-          "cost_p50_inr": 1676136.9082669122,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 112.11292419776463,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.547843,
-          "lng": 73.996557
-        },
-        {
           "site_id": "89608e26d27ffff:mini_forest",
           "h3": "89608e26d27ffff",
           "type": "mini_forest",
@@ -15708,7 +15697,7 @@
         },
         "objective_norm": 17.028102583030034
       },
-      "gain_vs_top_need_pct": 50.54030819677318
+      "gain_vs_top_need_pct": 50.83744841355303
     },
     {
       "preset": "heat_first",
@@ -16944,34 +16933,34 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.22746991718198145,
+        "gap": 0.2267420564501122,
         "prefiltered": true,
         "candidates": 3000
       },
       "n_sites": 161,
       "by_type": {
-        "mini_forest": 7,
-        "pocket_park": 154
+        "mini_forest": 8,
+        "pocket_park": 153
       },
       "cost_pv_inr": {
-        "p10": 1331285831.6204991,
-        "p50": 1362473247.1038375,
-        "p90": 1393122784.6819108
+        "p10": 1331484146.4221215,
+        "p50": 1362479354.3560457,
+        "p90": 1394044648.5329778
       },
       "cooling_person_degrees": {
-        "p10": 128810.62656701176,
-        "p50": 132337.87410449056,
-        "p90": 136151.320640967
+        "p10": 128528.05312934295,
+        "p50": 132155.30957956263,
+        "p90": 135978.05988771503
       },
       "carbon_t_co2e": {
-        "p10": 2658.291052388645,
-        "p50": 2888.141946263647,
-        "p90": 3130.6529686959184
+        "p10": 3046.434235762809,
+        "p50": 3278.6989721000105,
+        "p90": 3537.4258047811027
       },
-      "people_newly_served": 773302.2809867859,
-      "prob_within_budget": 0.345,
-      "high_need_share_of_spend": 0.7378062072676513,
-      "objective_norm": 52.37015020942342,
+      "people_newly_served": 771089.4176063538,
+      "prob_within_budget": 0.343,
+      "high_need_share_of_spend": 0.7386466735599122,
+      "objective_norm": 52.41949020699114,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -17260,6 +17249,19 @@
           "lng": 73.764014
         },
         {
+          "site_id": "8960884207bffff:pocket_park",
+          "h3": "8960884207bffff",
+          "type": "pocket_park",
+          "area_ha": 0.6466437654776884,
+          "cost_p50_inr": 4234716.420031473,
+          "cooling_person_degrees_p50": 269.83273867152803,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 3530.852340698242,
+          "high_need": false,
+          "lat": 18.573058,
+          "lng": 73.792934
+        },
+        {
           "site_id": "89608842313ffff:pocket_park",
           "h3": "89608842313ffff",
           "type": "pocket_park",
@@ -17388,19 +17390,6 @@
           "high_need": true,
           "lat": 18.6278,
           "lng": 73.800769
-        },
-        {
-          "site_id": "8960884338fffff:pocket_park",
-          "h3": "8960884338fffff",
-          "type": "pocket_park",
-          "area_ha": 0.8084481365432807,
-          "cost_p50_inr": 5290173.2739447,
-          "cooling_person_degrees_p50": 544.015205442151,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 1984.098388671875,
-          "high_need": false,
-          "lat": 18.625092,
-          "lng": 73.808361
         },
         {
           "site_id": "896088433a3ffff:pocket_park",
@@ -18885,19 +18874,6 @@
           "lng": 73.897779
         },
         {
-          "site_id": "896088c9b23ffff:pocket_park",
-          "h3": "896088c9b23ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7049235474006113,
-          "cost_p50_inr": 4618671.715365406,
-          "cooling_person_degrees_p50": 537.0274549358029,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5666.043724060059,
-          "high_need": true,
-          "lat": 18.485663,
-          "lng": 73.941176
-        },
-        {
           "site_id": "896088c9b27ffff:pocket_park",
           "h3": "896088c9b27ffff",
           "type": "pocket_park",
@@ -18905,7 +18881,7 @@
           "cost_p50_inr": 8316457.517487783,
           "cooling_person_degrees_p50": 772.2315228019941,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 4442.139633178711,
+          "people_newly_served_marginal": 6348.566024780273,
           "high_need": true,
           "lat": 18.484498,
           "lng": 73.938242
@@ -18989,19 +18965,6 @@
           "lng": 73.770408
         },
         {
-          "site_id": "896088420afffff:mini_forest",
-          "h3": "896088420afffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8715373.208921306,
-          "cooling_person_degrees_p50": 388.6363399224216,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.559466,
-          "lng": 73.787614
-        },
-        {
           "site_id": "89608850107ffff:mini_forest",
           "h3": "89608850107ffff",
           "type": "mini_forest",
@@ -19015,6 +18978,19 @@
           "lng": 73.856407
         },
         {
+          "site_id": "89608851483ffff:mini_forest",
+          "h3": "89608851483ffff",
+          "type": "mini_forest",
+          "area_ha": 1.0,
+          "cost_p50_inr": 8688207.851822412,
+          "cooling_person_degrees_p50": 547.3515526859727,
+          "carbon_t_co2e_p50": 580.1599408000001,
+          "people_newly_served_marginal": 0.0,
+          "high_need": false,
+          "lat": 18.549803,
+          "lng": 73.92918
+        },
+        {
           "site_id": "8960885289bffff:mini_forest",
           "h3": "8960885289bffff",
           "type": "mini_forest",
@@ -19026,6 +19002,19 @@
           "high_need": false,
           "lat": 18.46121,
           "lng": 73.857947
+        },
+        {
+          "site_id": "896088c9b23ffff:mini_forest",
+          "h3": "896088c9b23ffff",
+          "type": "mini_forest",
+          "area_ha": 0.7049235474006113,
+          "cost_p50_inr": 6064700.866043607,
+          "cooling_person_degrees_p50": 485.22669378130604,
+          "carbon_t_co2e_p50": 408.9684035284647,
+          "people_newly_served_marginal": 0.0,
+          "high_need": true,
+          "lat": 18.485663,
+          "lng": 73.941176
         },
         {
           "site_id": "89608e26d27ffff:mini_forest",
@@ -19087,7 +19076,7 @@
         },
         "objective_norm": 28.486930151925073
       },
-      "gain_vs_top_need_pct": 83.8392200567964
+      "gain_vs_top_need_pct": 84.01242228429015
     },
     {
       "preset": "heat_first",
@@ -21493,7 +21482,7 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.9719530165994518,
+        "gap": 0.9714268819336399,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -21503,24 +21492,24 @@
         "pocket_park": 9
       },
       "cost_pv_inr": {
-        "p10": 38303192.37930849,
-        "p50": 42567621.77985476,
-        "p90": 46600845.203487866
+        "p10": 38606295.50430591,
+        "p50": 42535346.199504584,
+        "p90": 46728886.33409031
       },
       "cooling_person_degrees": {
-        "p10": 1912.4243364070594,
-        "p50": 2432.286555626891,
-        "p90": 2978.6651462494606
+        "p10": 2737.748434790677,
+        "p50": 3431.24027221047,
+        "p90": 4170.761031066332
       },
       "carbon_t_co2e": {
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.0
       },
-      "people_newly_served": 55015.913749694824,
-      "prob_within_budget": 0.467,
-      "high_need_share_of_spend": 0.7962399898734843,
-      "objective_norm": 3.5890916676575007,
+      "people_newly_served": 54775.53496551514,
+      "prob_within_budget": 0.463,
+      "high_need_share_of_spend": 0.7978253668918635,
+      "objective_norm": 3.656426118367575,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -21534,6 +21523,19 @@
           "high_need": true,
           "lat": 18.635524,
           "lng": 73.76981
+        },
+        {
+          "site_id": "8960884026fffff:pocket_park",
+          "h3": "8960884026fffff",
+          "type": "pocket_park",
+          "area_ha": 0.5111957186544341,
+          "cost_p50_inr": 3351437.0110907154,
+          "cooling_person_degrees_p50": 333.6583467057006,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5194.093505859375,
+          "high_need": false,
+          "lat": 18.64444,
+          "lng": 73.763417
         },
         {
           "site_id": "896088410a3ffff:pocket_park",
@@ -21562,19 +21564,6 @@
           "lng": 73.796107
         },
         {
-          "site_id": "896088501bbffff:pocket_park",
-          "h3": "896088501bbffff",
-          "type": "pocket_park",
-          "area_ha": 0.5208724607964088,
-          "cost_p50_inr": 3362823.1099685724,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7016.287063598633,
-          "high_need": false,
-          "lat": 18.504341,
-          "lng": 73.85814
-        },
-        {
           "site_id": "896088503d7ffff:pocket_park",
           "h3": "896088503d7ffff",
           "type": "pocket_park",
@@ -21588,17 +21577,17 @@
           "lng": 73.871126
         },
         {
-          "site_id": "896088506d3ffff:pocket_park",
-          "h3": "896088506d3ffff",
+          "site_id": "896088528c3ffff:pocket_park",
+          "h3": "896088528c3ffff",
           "type": "pocket_park",
-          "area_ha": 0.6508639290562444,
-          "cost_p50_inr": 4233356.590000074,
-          "cooling_person_degrees_p50": -0.0,
+          "area_ha": 0.6636330275229356,
+          "cost_p50_inr": 4413723.308962138,
+          "cooling_person_degrees_p50": 570.5877060588033,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 6901.047760009766,
+          "people_newly_served_marginal": 8482.862533569336,
           "high_need": true,
-          "lat": 18.525321,
-          "lng": 73.910911
+          "lat": 18.467428,
+          "lng": 73.859145
         },
         {
           "site_id": "89608858d03ffff:pocket_park",
@@ -21660,7 +21649,7 @@
         },
         "objective_norm": 2.27189785255761
       },
-      "gain_vs_top_need_pct": 57.977686523936256
+      "gain_vs_top_need_pct": 60.94148397786986
     },
     {
       "preset": "access_first",
@@ -21668,35 +21657,48 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.9775629720214168,
+        "gap": 0.9740411601031854,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 7,
+      "n_sites": 8,
       "by_type": {
-        "mini_forest": 1,
-        "pocket_park": 6
+        "mini_forest": 0,
+        "pocket_park": 8
       },
       "cost_pv_inr": {
-        "p10": 36697659.2134803,
-        "p50": 42119614.08231348,
-        "p90": 47434356.4014442
+        "p10": 37914218.20280636,
+        "p50": 42478020.184379674,
+        "p90": 47022040.45576087
       },
       "cooling_person_degrees": {
-        "p10": 2052.333950108507,
-        "p50": 2652.044946720119,
-        "p90": 3361.7648744256508
+        "p10": 2073.108087916448,
+        "p50": 2660.08497128213,
+        "p90": 3361.6980154534035
       },
       "carbon_t_co2e": {
-        "p10": 75.41860441810658,
-        "p50": 95.57786129349932,
-        "p90": 114.66169556118021
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0
       },
-      "people_newly_served": 42261.926696777344,
-      "prob_within_budget": 0.523,
-      "high_need_share_of_spend": 0.690055377930111,
-      "objective_norm": 2.873563364145862,
+      "people_newly_served": 50233.08144378662,
+      "prob_within_budget": 0.481,
+      "high_need_share_of_spend": 0.5188308167973185,
+      "objective_norm": 3.324626086069697,
       "sites": [
+        {
+          "site_id": "8960884026fffff:pocket_park",
+          "h3": "8960884026fffff",
+          "type": "pocket_park",
+          "area_ha": 0.5111957186544341,
+          "cost_p50_inr": 3351437.0110907154,
+          "cooling_person_degrees_p50": 333.6583467057006,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5194.093505859375,
+          "high_need": false,
+          "lat": 18.64444,
+          "lng": 73.763417
+        },
         {
           "site_id": "896088410a3ffff:pocket_park",
           "h3": "896088410a3ffff",
@@ -21711,43 +21713,56 @@
           "lng": 73.790371
         },
         {
-          "site_id": "896088415d7ffff:pocket_park",
-          "h3": "896088415d7ffff",
+          "site_id": "89608842687ffff:pocket_park",
+          "h3": "89608842687ffff",
           "type": "pocket_park",
-          "area_ha": 2.0,
-          "cost_p50_inr": 12794504.771666601,
-          "cooling_person_degrees_p50": 341.04937674626655,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7369.50048828125,
-          "high_need": true,
-          "lat": 18.640994,
-          "lng": 73.797901
-        },
-        {
-          "site_id": "896088503d7ffff:pocket_park",
-          "h3": "896088503d7ffff",
-          "type": "pocket_park",
-          "area_ha": 0.5328093781855249,
-          "cost_p50_inr": 3486838.502072109,
-          "cooling_person_degrees_p50": 445.03976162113815,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8213.781021118164,
-          "high_need": true,
-          "lat": 18.529596,
-          "lng": 73.871126
-        },
-        {
-          "site_id": "8960885154bffff:pocket_park",
-          "h3": "8960885154bffff",
-          "type": "pocket_park",
-          "area_ha": 0.5130152905198775,
-          "cost_p50_inr": 3382295.3456538995,
+          "area_ha": 0.6079629629629628,
+          "cost_p50_inr": 3946850.781549345,
           "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5443.867004394531,
+          "people_newly_served_marginal": 3684.6998596191406,
+          "high_need": false,
+          "lat": 18.564921,
+          "lng": 73.815705
+        },
+        {
+          "site_id": "8960884332fffff:pocket_park",
+          "h3": "8960884332fffff",
+          "type": "pocket_park",
+          "area_ha": 0.6985185185185183,
+          "cost_p50_inr": 4543749.59792065,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7754.293670654297,
           "high_need": true,
-          "lat": 18.559129,
-          "lng": 73.909312
+          "lat": 18.631676,
+          "lng": 73.796107
+        },
+        {
+          "site_id": "8960885038bffff:pocket_park",
+          "h3": "8960885038bffff",
+          "type": "pocket_park",
+          "area_ha": 0.5629683995922528,
+          "cost_p50_inr": 3670123.026782831,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8416.075790405273,
+          "high_need": true,
+          "lat": 18.52843,
+          "lng": 73.868195
+        },
+        {
+          "site_id": "89608851263ffff:pocket_park",
+          "h3": "89608851263ffff",
+          "type": "pocket_park",
+          "area_ha": 0.9167474747474745,
+          "cost_p50_inr": 5964013.181944165,
+          "cooling_person_degrees_p50": 325.81125841751754,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 3949.1404342651367,
+          "high_need": true,
+          "lat": 18.599147,
+          "lng": 73.908912
         },
         {
           "site_id": "896088528c3ffff:pocket_park",
@@ -21774,19 +21789,6 @@
           "high_need": false,
           "lat": 18.460052,
           "lng": 73.811743
-        },
-        {
-          "site_id": "89608851b37ffff:mini_forest",
-          "h3": "89608851b37ffff",
-          "type": "mini_forest",
-          "area_ha": 0.17069317023445463,
-          "cost_p50_inr": 1496228.0983424291,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 99.02933953818554,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.577742,
-          "lng": 73.826288
         }
       ],
       "baseline_top_need": {
@@ -21809,7 +21811,7 @@
         },
         "objective_norm": 2.27189785255761
       },
-      "gain_vs_top_need_pct": 26.48294732577531
+      "gain_vs_top_need_pct": 46.33695270792957
     },
     {
       "preset": "access_first",
@@ -22888,7 +22890,7 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.9262873749402062,
+        "gap": 0.9261205334041158,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -22898,24 +22900,24 @@
         "pocket_park": 32
       },
       "cost_pv_inr": {
-        "p10": 160728988.00083283,
-        "p50": 169321772.73356745,
-        "p90": 178890897.60682073
+        "p10": 161122935.39178512,
+        "p50": 170072661.99216554,
+        "p90": 179516300.88345858
       },
       "cooling_person_degrees": {
-        "p10": 5287.24405213025,
-        "p50": 6134.5585697378265,
-        "p90": 6908.451414026849
+        "p10": 5615.174428468976,
+        "p50": 6495.8608242602895,
+        "p90": 7249.662473657752
       },
       "carbon_t_co2e": {
         "p10": 47.4590963604724,
         "p50": 60.76157251130179,
         "p90": 73.5671709652361
       },
-      "people_newly_served": 149625.10162734985,
-      "prob_within_budget": 0.486,
-      "high_need_share_of_spend": 0.5066076034057183,
-      "objective_norm": 9.826334504150326,
+      "people_newly_served": 150648.7459640503,
+      "prob_within_budget": 0.456,
+      "high_need_share_of_spend": 0.5045722524751817,
+      "objective_norm": 9.925082728102511,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -22981,6 +22983,19 @@
           "high_need": true,
           "lat": 18.655381,
           "lng": 73.819606
+        },
+        {
+          "site_id": "89608842267ffff:pocket_park",
+          "h3": "89608842267ffff",
+          "type": "pocket_park",
+          "area_ha": 0.7421063241212341,
+          "cost_p50_inr": 4831978.092845881,
+          "cooling_person_degrees_p50": 384.03882140330677,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 3481.2416229248047,
+          "high_need": false,
+          "lat": 18.592467,
+          "lng": 73.791262
         },
         {
           "site_id": "8960884266bffff:pocket_park",
@@ -23217,19 +23232,6 @@
           "lng": 73.891385
         },
         {
-          "site_id": "89608852b17ffff:pocket_park",
-          "h3": "89608852b17ffff",
-          "type": "pocket_park",
-          "area_ha": 0.6377307054082388,
-          "cost_p50_inr": 4161353.6705677994,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 2457.5972862243652,
-          "high_need": false,
-          "lat": 18.477534,
-          "lng": 73.834038
-        },
-        {
           "site_id": "89608852e7bffff:pocket_park",
           "h3": "89608852e7bffff",
           "type": "pocket_park",
@@ -23367,7 +23369,7 @@
         },
         "objective_norm": 6.68708992606073
       },
-      "gain_vs_top_need_pct": 46.944853632899786
+      "gain_vs_top_need_pct": 48.421553139621636
     },
     {
       "preset": "access_first",
@@ -25168,34 +25170,34 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.8120226331737085,
+        "gap": 0.8116172235852978,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 107,
+      "n_sites": 108,
       "by_type": {
-        "mini_forest": 36,
+        "mini_forest": 37,
         "pocket_park": 71
       },
       "cost_pv_inr": {
-        "p10": 670799592.0202813,
-        "p50": 685430832.0355217,
-        "p90": 701929352.9314542
+        "p10": 670703539.072157,
+        "p50": 685619630.6509501,
+        "p90": 702184988.2944583
       },
       "cooling_person_degrees": {
-        "p10": 16990.258480271,
-        "p50": 18377.51090637991,
-        "p90": 19757.29321621875
+        "p10": 17016.04370082786,
+        "p50": 18537.374121653083,
+        "p90": 19904.12375346273
       },
       "carbon_t_co2e": {
-        "p10": 17861.168453216287,
-        "p50": 18487.37286554944,
-        "p90": 19103.706403577897
+        "p10": 17938.29254576515,
+        "p50": 18561.62353819342,
+        "p90": 19175.90491292446
       },
-      "people_newly_served": 317702.11714553833,
-      "prob_within_budget": 0.23,
-      "high_need_share_of_spend": 0.4900389482264241,
-      "objective_norm": 27.90428152519459,
+      "people_newly_served": 318319.54429244995,
+      "prob_within_budget": 0.223,
+      "high_need_share_of_spend": 0.483707045369911,
+      "objective_norm": 27.964462836528632,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -25495,6 +25497,19 @@
           "high_need": false,
           "lat": 18.504337,
           "lng": 73.901447
+        },
+        {
+          "site_id": "89608850523ffff:pocket_park",
+          "h3": "89608850523ffff",
+          "type": "pocket_park",
+          "area_ha": 0.6775272727272728,
+          "cost_p50_inr": 4428324.044075448,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5265.487503051758,
+          "high_need": false,
+          "lat": 18.49657,
+          "lng": 73.867466
         },
         {
           "site_id": "8960885062bffff:pocket_park",
@@ -25809,6 +25824,19 @@
           "lng": 73.937641
         },
         {
+          "site_id": "896088528c3ffff:pocket_park",
+          "h3": "896088528c3ffff",
+          "type": "pocket_park",
+          "area_ha": 0.6636330275229356,
+          "cost_p50_inr": 4413723.308962138,
+          "cooling_person_degrees_p50": 570.5877060588033,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8482.862533569336,
+          "high_need": true,
+          "lat": 18.467428,
+          "lng": 73.859145
+        },
+        {
           "site_id": "896088529afffff:pocket_park",
           "h3": "896088529afffff",
           "type": "pocket_park",
@@ -25939,19 +25967,6 @@
           "lng": 73.964721
         },
         {
-          "site_id": "8960885728fffff:pocket_park",
-          "h3": "8960885728fffff",
-          "type": "pocket_park",
-          "area_ha": 0.5572282828282826,
-          "cost_p50_inr": 3671846.7061124905,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 6782.645523071289,
-          "high_need": true,
-          "lat": 18.481028,
-          "lng": 73.799557
-        },
-        {
           "site_id": "8960885746fffff:pocket_park",
           "h3": "8960885746fffff",
           "type": "pocket_park",
@@ -25963,19 +25978,6 @@
           "high_need": false,
           "lat": 18.459664,
           "lng": 73.803558
-        },
-        {
-          "site_id": "89608857653ffff:pocket_park",
-          "h3": "89608857653ffff",
-          "type": "pocket_park",
-          "area_ha": 0.9175255255255252,
-          "cost_p50_inr": 5901524.641869966,
-          "cooling_person_degrees_p50": 621.1973994435707,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 6348.277366638184,
-          "high_need": true,
-          "lat": 18.477923,
-          "lng": 73.820591
         },
         {
           "site_id": "8960885a8bbffff:pocket_park",
@@ -26119,6 +26121,19 @@
           "high_need": true,
           "lat": 18.582057,
           "lng": 73.981485
+        },
+        {
+          "site_id": "896088410b7ffff:mini_forest",
+          "h3": "896088410b7ffff",
+          "type": "mini_forest",
+          "area_ha": 0.1315648148148148,
+          "cost_p50_inr": 1132933.8407193595,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 76.32863517432594,
+          "people_newly_served_marginal": 0.0,
+          "high_need": true,
+          "lat": 18.654954,
+          "lng": 73.789773
         },
         {
           "site_id": "89608841c2fffff:mini_forest",
@@ -26609,7 +26624,7 @@
         },
         "objective_norm": 21.068726371535693
       },
-      "gain_vs_top_need_pct": 32.44408339221626
+      "gain_vs_top_need_pct": 32.729726246334614
     },
     {
       "preset": "access_first",
@@ -26617,34 +26632,34 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.8112046132548186,
+        "gap": 0.7924836006308877,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 117,
+      "n_sites": 115,
       "by_type": {
-        "mini_forest": 36,
-        "pocket_park": 81
+        "mini_forest": 19,
+        "pocket_park": 96
       },
       "cost_pv_inr": {
-        "p10": 668044779.372142,
-        "p50": 684972471.1068627,
-        "p90": 701016949.2136475
+        "p10": 664408890.9797493,
+        "p50": 682256202.7037488,
+        "p90": 699906674.2623029
       },
       "cooling_person_degrees": {
-        "p10": 21550.50547321486,
-        "p50": 23144.88012177293,
-        "p90": 24682.82779293072
+        "p10": 24295.172791772264,
+        "p50": 25929.105391217578,
+        "p90": 27624.087852268833
       },
       "carbon_t_co2e": {
-        "p10": 13268.625064248477,
-        "p50": 13776.857490228136,
-        "p90": 14272.884614076123
+        "p10": 5840.761145852702,
+        "p50": 6157.169461015952,
+        "p90": 6463.935763104314
       },
-      "people_newly_served": 340593.40142440796,
-      "prob_within_budget": 0.252,
-      "high_need_share_of_spend": 0.652951093501474,
-      "objective_norm": 28.03371100407423,
+      "people_newly_served": 425863.54932785034,
+      "prob_within_budget": 0.344,
+      "high_need_share_of_spend": 0.6267095403896851,
+      "objective_norm": 30.813527355799383,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -26673,17 +26688,17 @@
           "lng": 73.772738
         },
         {
-          "site_id": "8960884026fffff:pocket_park",
-          "h3": "8960884026fffff",
+          "site_id": "8960884026bffff:pocket_park",
+          "h3": "8960884026bffff",
           "type": "pocket_park",
-          "area_ha": 0.5111957186544341,
-          "cost_p50_inr": 3351437.0110907154,
-          "cooling_person_degrees_p50": 333.6583467057006,
+          "area_ha": 0.5263001476128583,
+          "cost_p50_inr": 3417737.651854885,
+          "cooling_person_degrees_p50": 125.71215016302526,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5194.093505859375,
+          "people_newly_served_marginal": 2394.276885986328,
           "high_need": false,
-          "lat": 18.64444,
-          "lng": 73.763417
+          "lat": 18.645608,
+          "lng": 73.766345
         },
         {
           "site_id": "896088410a3ffff:pocket_park",
@@ -26736,32 +26751,6 @@
           "high_need": false,
           "lat": 18.650281,
           "lng": 73.778058
-        },
-        {
-          "site_id": "896088414cbffff:pocket_park",
-          "h3": "896088414cbffff",
-          "type": "pocket_park",
-          "area_ha": 0.5419069069069068,
-          "cost_p50_inr": 3537702.1990325646,
-          "cooling_person_degrees_p50": 586.6201985996928,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5251.697418212891,
-          "high_need": true,
-          "lat": 18.655381,
-          "lng": 73.819606
-        },
-        {
-          "site_id": "8960884156bffff:pocket_park",
-          "h3": "8960884156bffff",
-          "type": "pocket_park",
-          "area_ha": 0.5013761467889908,
-          "cost_p50_inr": 3287202.191212953,
-          "cooling_person_degrees_p50": 112.00234339846331,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5205.811065673828,
-          "high_need": true,
-          "lat": 18.653786,
-          "lng": 73.786844
         },
         {
           "site_id": "896088415c3ffff:pocket_park",
@@ -26842,6 +26831,19 @@
           "lng": 73.758756
         },
         {
+          "site_id": "89608842003ffff:pocket_park",
+          "h3": "89608842003ffff",
+          "type": "pocket_park",
+          "area_ha": 0.617781893004115,
+          "cost_p50_inr": 4080734.8572722403,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 2804.331039428711,
+          "high_need": false,
+          "lat": 18.564906,
+          "lng": 73.794068
+        },
+        {
           "site_id": "8960884207bffff:pocket_park",
           "h3": "8960884207bffff",
           "type": "pocket_park",
@@ -26853,6 +26855,19 @@
           "high_need": false,
           "lat": 18.573058,
           "lng": 73.792934
+        },
+        {
+          "site_id": "89608842153ffff:pocket_park",
+          "h3": "89608842153ffff",
+          "type": "pocket_park",
+          "area_ha": 0.9330336391437304,
+          "cost_p50_inr": 6186812.131608535,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7433.061782836914,
+          "high_need": true,
+          "lat": 18.562178,
+          "lng": 73.780026
         },
         {
           "site_id": "89608842267ffff:pocket_park",
@@ -26881,6 +26896,19 @@
           "lng": 73.806917
         },
         {
+          "site_id": "89608842643ffff:pocket_park",
+          "h3": "89608842643ffff",
+          "type": "pocket_park",
+          "area_ha": 0.6023241590214065,
+          "cost_p50_inr": 3967481.5744171483,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4801.296157836914,
+          "high_need": true,
+          "lat": 18.580455,
+          "lng": 73.818696
+        },
+        {
           "site_id": "8960884266bffff:pocket_park",
           "h3": "8960884266bffff",
           "type": "pocket_park",
@@ -26892,6 +26920,32 @@
           "high_need": true,
           "lat": 18.583167,
           "lng": 73.811105
+        },
+        {
+          "site_id": "896088426c3ffff:pocket_park",
+          "h3": "896088426c3ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8634036410063066,
+          "cost_p50_inr": 5679713.171657182,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5977.562637329102,
+          "high_need": true,
+          "lat": 18.573468,
+          "lng": 73.82276
+        },
+        {
+          "site_id": "8960884300bffff:pocket_park",
+          "h3": "8960884300bffff",
+          "type": "pocket_park",
+          "area_ha": 0.9547636363636363,
+          "cost_p50_inr": 6215169.271875972,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 2620.427146911621,
+          "high_need": false,
+          "lat": 18.619672,
+          "lng": 73.823546
         },
         {
           "site_id": "896088430cbffff:pocket_park",
@@ -26933,17 +26987,17 @@
           "lng": 73.823671
         },
         {
-          "site_id": "896088432dbffff:pocket_park",
-          "h3": "896088432dbffff",
+          "site_id": "89608843397ffff:pocket_park",
+          "h3": "89608843397ffff",
           "type": "pocket_park",
-          "area_ha": 0.6424791029561671,
-          "cost_p50_inr": 4198902.279567033,
-          "cooling_person_degrees_p50": 144.92282342300052,
+          "area_ha": 0.8572852852852851,
+          "cost_p50_inr": 5575619.996204434,
+          "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5331.846694946289,
+          "people_newly_served_marginal": 5767.295913696289,
           "high_need": true,
-          "lat": 18.639875,
-          "lng": 73.838262
+          "lat": 18.620047,
+          "lng": 73.810094
         },
         {
           "site_id": "89608843653ffff:pocket_park",
@@ -26972,6 +27026,71 @@
           "lng": 73.839397
         },
         {
+          "site_id": "8960884368bffff:pocket_park",
+          "h3": "8960884368bffff",
+          "type": "pocket_park",
+          "area_ha": 0.682841997961264,
+          "cost_p50_inr": 4391390.656529822,
+          "cooling_person_degrees_p50": 395.02961148758186,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5181.158111572266,
+          "high_need": false,
+          "lat": 18.620859,
+          "lng": 73.848126
+        },
+        {
+          "site_id": "89608850047ffff:pocket_park",
+          "h3": "89608850047ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8912305295950157,
+          "cost_p50_inr": 5838783.878064569,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6783.017135620117,
+          "high_need": false,
+          "lat": 18.524934,
+          "lng": 73.881054
+        },
+        {
+          "site_id": "89608850127ffff:pocket_park",
+          "h3": "89608850127ffff",
+          "type": "pocket_park",
+          "area_ha": 1.0655686868686867,
+          "cost_p50_inr": 6972491.060725376,
+          "cooling_person_degrees_p50": 820.2765306679706,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8267.618072509766,
+          "high_need": true,
+          "lat": 18.509003,
+          "lng": 73.848215
+        },
+        {
+          "site_id": "8960885019bffff:pocket_park",
+          "h3": "8960885019bffff",
+          "type": "pocket_park",
+          "area_ha": 0.8667484848484844,
+          "cost_p50_inr": 5671162.362877654,
+          "cooling_person_degrees_p50": 235.98693165170553,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6698.951324462891,
+          "high_need": true,
+          "lat": 18.50473,
+          "lng": 73.866333
+        },
+        {
+          "site_id": "896088501afffff:pocket_park",
+          "h3": "896088501afffff",
+          "type": "pocket_park",
+          "area_ha": 0.8490080938826813,
+          "cost_p50_inr": 5534522.319093524,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4585.235382080078,
+          "high_need": false,
+          "lat": 18.505118,
+          "lng": 73.852878
+        },
+        {
           "site_id": "896088501bbffff:pocket_park",
           "h3": "896088501bbffff",
           "type": "pocket_park",
@@ -26996,6 +27115,19 @@
           "high_need": false,
           "lat": 18.549025,
           "lng": 73.891115
+        },
+        {
+          "site_id": "896088503d7ffff:pocket_park",
+          "h3": "896088503d7ffff",
+          "type": "pocket_park",
+          "area_ha": 0.5328093781855249,
+          "cost_p50_inr": 3486838.502072109,
+          "cooling_person_degrees_p50": 445.03976162113815,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8213.781021118164,
+          "high_need": true,
+          "lat": 18.529596,
+          "lng": 73.871126
         },
         {
           "site_id": "89608850433ffff:pocket_park",
@@ -27035,19 +27167,6 @@
           "high_need": false,
           "lat": 18.500841,
           "lng": 73.89265
-        },
-        {
-          "site_id": "896088504b3ffff:pocket_park",
-          "h3": "896088504b3ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7243302752293576,
-          "cost_p50_inr": 4736417.939718608,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 2388.3023071289062,
-          "high_need": false,
-          "lat": 18.495788,
-          "lng": 73.894383
         },
         {
           "site_id": "896088504c7ffff:pocket_park",
@@ -27154,6 +27273,58 @@
           "lng": 73.833157
         },
         {
+          "site_id": "89608850c43ffff:pocket_park",
+          "h3": "89608850c43ffff",
+          "type": "pocket_park",
+          "area_ha": 1.9066913580246907,
+          "cost_p50_inr": 12614787.427153539,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7407.355743408203,
+          "high_need": true,
+          "lat": 18.50978,
+          "lng": 73.842954
+        },
+        {
+          "site_id": "89608850c4bffff:pocket_park",
+          "h3": "89608850c4bffff",
+          "type": "pocket_park",
+          "area_ha": 2.0,
+          "cost_p50_inr": 13014538.653530791,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6084.83479309082,
+          "high_need": true,
+          "lat": 18.512887,
+          "lng": 73.843552
+        },
+        {
+          "site_id": "89608850c5bffff:pocket_park",
+          "h3": "89608850c5bffff",
+          "type": "pocket_park",
+          "area_ha": 0.9949449541284396,
+          "cost_p50_inr": 6583634.401838086,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 1531.314697265625,
+          "high_need": true,
+          "lat": 18.510945,
+          "lng": 73.845884
+        },
+        {
+          "site_id": "89608850ccbffff:pocket_park",
+          "h3": "89608850ccbffff",
+          "type": "pocket_park",
+          "area_ha": 2.0,
+          "cost_p50_inr": 13086538.83183851,
+          "cooling_person_degrees_p50": 47.26938586695573,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5231.146041870117,
+          "high_need": true,
+          "lat": 18.505895,
+          "lng": 73.847616
+        },
+        {
           "site_id": "89608850d7bffff:pocket_park",
           "h3": "89608850d7bffff",
           "type": "pocket_park",
@@ -27187,10 +27358,36 @@
           "cost_p50_inr": 3416289.730479732,
           "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 6885.823577880859,
+          "people_newly_served_marginal": 6380.367706298828,
           "high_need": false,
           "lat": 18.513664,
           "lng": 73.838291
+        },
+        {
+          "site_id": "89608850ecfffff:pocket_park",
+          "h3": "89608850ecfffff",
+          "type": "pocket_park",
+          "area_ha": 0.9747461773700304,
+          "cost_p50_inr": 6344941.298936337,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4750.439483642578,
+          "high_need": false,
+          "lat": 18.526485,
+          "lng": 73.848878
+        },
+        {
+          "site_id": "8960885101bffff:pocket_park",
+          "h3": "8960885101bffff",
+          "type": "pocket_park",
+          "area_ha": 0.543137614678899,
+          "cost_p50_inr": 3587926.757943038,
+          "cooling_person_degrees_p50": 140.93643797701645,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4801.976387023926,
+          "high_need": true,
+          "lat": 18.571563,
+          "lng": 73.911712
         },
         {
           "site_id": "896088511b3ffff:pocket_park",
@@ -27258,6 +27455,19 @@
           "lng": 73.888914
         },
         {
+          "site_id": "89608851417ffff:pocket_park",
+          "h3": "89608851417ffff",
+          "type": "pocket_park",
+          "area_ha": 0.9444475308641972,
+          "cost_p50_inr": 6212092.209717403,
+          "cooling_person_degrees_p50": 590.0497598081183,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5230.040176391602,
+          "high_need": true,
+          "lat": 18.553689,
+          "lng": 73.924513
+        },
+        {
           "site_id": "8960885141bffff:pocket_park",
           "h3": "8960885141bffff",
           "type": "pocket_park",
@@ -27297,6 +27507,19 @@
           "lng": 73.920446
         },
         {
+          "site_id": "896088514dbffff:pocket_park",
+          "h3": "896088514dbffff",
+          "type": "pocket_park",
+          "area_ha": 0.8957155963302752,
+          "cost_p50_inr": 5903080.871714666,
+          "cooling_person_degrees_p50": 793.8774595293613,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7299.573715209961,
+          "high_need": true,
+          "lat": 18.558352,
+          "lng": 73.936249
+        },
+        {
           "site_id": "8960885154bffff:pocket_park",
           "h3": "8960885154bffff",
           "type": "pocket_park",
@@ -27323,32 +27546,6 @@
           "lng": 73.85553
         },
         {
-          "site_id": "89608851867ffff:pocket_park",
-          "h3": "89608851867ffff",
-          "type": "pocket_park",
-          "area_ha": 0.766422222222222,
-          "cost_p50_inr": 5016221.460949355,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 2943.100326538086,
-          "high_need": false,
-          "lat": 18.573481,
-          "lng": 73.844405
-        },
-        {
-          "site_id": "89608851ac7ffff:pocket_park",
-          "h3": "89608851ac7ffff",
-          "type": "pocket_park",
-          "area_ha": 1.0448766564729866,
-          "cost_p50_inr": 6883414.95742794,
-          "cooling_person_degrees_p50": 296.99091159655603,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 3703.4022903442383,
-          "high_need": false,
-          "lat": 18.588637,
-          "lng": 73.860858
-        },
-        {
           "site_id": "89608851b97ffff:pocket_park",
           "h3": "89608851b97ffff",
           "type": "pocket_park",
@@ -27362,19 +27559,6 @@
           "lng": 73.838544
         },
         {
-          "site_id": "89608852117ffff:pocket_park",
-          "h3": "89608852117ffff",
-          "type": "pocket_park",
-          "area_ha": 0.945845056065239,
-          "cost_p50_inr": 6244372.107844377,
-          "cooling_person_degrees_p50": 292.5797509590745,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 4536.631301879883,
-          "high_need": false,
-          "lat": 18.458479,
-          "lng": 73.887189
-        },
-        {
           "site_id": "89608852573ffff:pocket_park",
           "h3": "89608852573ffff",
           "type": "pocket_park",
@@ -27386,6 +27570,19 @@
           "high_need": true,
           "lat": 18.453029,
           "lng": 73.90238
+        },
+        {
+          "site_id": "89608852a47ffff:pocket_park",
+          "h3": "89608852a47ffff",
+          "type": "pocket_park",
+          "area_ha": 0.7172363636363633,
+          "cost_p50_inr": 4704146.946619678,
+          "cooling_person_degrees_p50": 701.7697645884424,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 2300.97265625,
+          "high_need": false,
+          "lat": 18.495017,
+          "lng": 73.856343
         },
         {
           "site_id": "89608852b17ffff:pocket_park",
@@ -27414,19 +27611,6 @@
           "lng": 73.829377
         },
         {
-          "site_id": "89608852cc3ffff:pocket_park",
-          "h3": "89608852cc3ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7476515151515151,
-          "cost_p50_inr": 4780282.79368384,
-          "cooling_person_degrees_p50": 237.96095347262772,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5217.720306396484,
-          "high_need": true,
-          "lat": 18.45382,
-          "lng": 73.875465
-        },
-        {
           "site_id": "89608852e57ffff:pocket_park",
           "h3": "89608852e57ffff",
           "type": "pocket_park",
@@ -27440,17 +27624,69 @@
           "lng": 73.874996
         },
         {
-          "site_id": "896088531a3ffff:pocket_park",
-          "h3": "896088531a3ffff",
+          "site_id": "89608852ea7ffff:pocket_park",
+          "h3": "89608852ea7ffff",
           "type": "pocket_park",
-          "area_ha": 0.710946502057613,
-          "cost_p50_inr": 4675385.159662863,
+          "area_ha": 0.8941389853578356,
+          "cost_p50_inr": 5851184.985910097,
           "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 5541.711120605469,
+          "people_newly_served_marginal": 7608.9437255859375,
+          "high_need": false,
+          "lat": 18.466649,
+          "lng": 73.864406
+        },
+        {
+          "site_id": "89608852eabffff:pocket_park",
+          "h3": "89608852eabffff",
+          "type": "pocket_park",
+          "area_ha": 2.0,
+          "cost_p50_inr": 13182391.689748453,
+          "cooling_person_degrees_p50": 746.9839110501628,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 4471.920387268066,
+          "high_need": false,
+          "lat": 18.470923,
+          "lng": 73.867936
+        },
+        {
+          "site_id": "89608852eb3ffff:pocket_park",
+          "h3": "89608852eb3ffff",
+          "type": "pocket_park",
+          "area_ha": 1.4856008148568534,
+          "cost_p50_inr": 9474695.950827267,
+          "cooling_person_degrees_p50": 623.8580517382791,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6055.396469116211,
           "high_need": true,
-          "lat": 18.505888,
-          "lng": 73.912577
+          "lat": 18.46587,
+          "lng": 73.869668
+        },
+        {
+          "site_id": "89608852ebbffff:pocket_park",
+          "h3": "89608852ebbffff",
+          "type": "pocket_park",
+          "area_ha": 0.7075616161616161,
+          "cost_p50_inr": 4608185.852470346,
+          "cooling_person_degrees_p50": 204.90297088219017,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 1502.6947326660156,
+          "high_need": true,
+          "lat": 18.468979,
+          "lng": 73.870267
+        },
+        {
+          "site_id": "89608853007ffff:pocket_park",
+          "h3": "89608853007ffff",
+          "type": "pocket_park",
+          "area_ha": 0.701003086419753,
+          "cost_p50_inr": 4589140.3767582085,
+          "cooling_person_degrees_p50": 135.09594436275881,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 2083.764030456543,
+          "high_need": false,
+          "lat": 18.520264,
+          "lng": 73.934312
         },
         {
           "site_id": "89608853463ffff:pocket_park",
@@ -27583,19 +27819,6 @@
           "lng": 73.88186
         },
         {
-          "site_id": "896088cd2c3ffff:pocket_park",
-          "h3": "896088cd2c3ffff",
-          "type": "pocket_park",
-          "area_ha": 1.066807339449541,
-          "cost_p50_inr": 6808055.147756187,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 3047.1346282958984,
-          "high_need": true,
-          "lat": 18.440207,
-          "lng": 73.891787
-        },
-        {
           "site_id": "89608e2482bffff:pocket_park",
           "h3": "89608e2482bffff",
           "type": "pocket_park",
@@ -27607,19 +27830,6 @@
           "high_need": true,
           "lat": 18.57584,
           "lng": 73.958597
-        },
-        {
-          "site_id": "89608e24d27ffff:pocket_park",
-          "h3": "89608e24d27ffff",
-          "type": "pocket_park",
-          "area_ha": 1.0773078491335373,
-          "cost_p50_inr": 7048461.79072042,
-          "cooling_person_degrees_p50": 375.1044523581748,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 3751.330909729004,
-          "high_need": true,
-          "lat": 18.5498,
-          "lng": 73.950854
         },
         {
           "site_id": "89608e24e03ffff:pocket_park",
@@ -27739,58 +27949,6 @@
           "lng": 73.857947
         },
         {
-          "site_id": "89608858997ffff:mini_forest",
-          "h3": "89608858997ffff",
-          "type": "mini_forest",
-          "area_ha": 0.8812777777777777,
-          "cost_p50_inr": 7630186.065533142,
-          "cooling_person_degrees_p50": 192.72717189167895,
-          "carbon_t_co2e_p50": 511.2820633839111,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.649964,
-          "lng": 73.834796
-        },
-        {
-          "site_id": "89608e2493bffff:mini_forest",
-          "h3": "89608e2493bffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8659710.420938201,
-          "cooling_person_degrees_p50": 186.9482497377,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.565736,
-          "lng": 73.940385
-        },
-        {
-          "site_id": "89608e24d2fffff:mini_forest",
-          "h3": "89608e24d2fffff",
-          "type": "mini_forest",
-          "area_ha": 0.3884785837633472,
-          "cost_p50_inr": 3332363.953980064,
-          "cooling_person_degrees_p50": 65.1518544336897,
-          "carbon_t_co2e_p50": 225.3797121582114,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.55291,
-          "lng": 73.951455
-        },
-        {
-          "site_id": "89608e24e6fffff:mini_forest",
-          "h3": "89608e24e6fffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8668355.064216595,
-          "cooling_person_degrees_p50": 8.61790746738244,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.59022,
-          "lng": 73.980352
-        },
-        {
           "site_id": "89608e24e7bffff:mini_forest",
           "h3": "89608e24e7bffff",
           "type": "mini_forest",
@@ -27802,32 +27960,6 @@
           "high_need": false,
           "lat": 18.589442,
           "lng": 73.985624
-        },
-        {
-          "site_id": "89608e24ea3ffff:mini_forest",
-          "h3": "89608e24ea3ffff",
-          "type": "mini_forest",
-          "area_ha": 0.9657355967078186,
-          "cost_p50_inr": 8464428.951326057,
-          "cooling_person_degrees_p50": 79.57709409127851,
-          "carbon_t_co2e_p50": 560.2811066144608,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.573894,
-          "lng": 73.982617
-        },
-        {
-          "site_id": "89608e24ebbffff:mini_forest",
-          "h3": "89608e24ebbffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8639087.144573342,
-          "cooling_person_degrees_p50": 172.01463593711816,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.57506,
-          "lng": 73.985554
         },
         {
           "site_id": "89608e24ed7ffff:mini_forest",
@@ -27854,45 +27986,6 @@
           "high_need": false,
           "lat": 18.624033,
           "lng": 73.978759
-        },
-        {
-          "site_id": "89608e259cbffff:mini_forest",
-          "h3": "89608e259cbffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8733190.574333131,
-          "cooling_person_degrees_p50": 9.466859023541334,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.620147,
-          "lng": 73.98343
-        },
-        {
-          "site_id": "89608e25c83ffff:mini_forest",
-          "h3": "89608e25c83ffff",
-          "type": "mini_forest",
-          "area_ha": 0.8364301732925584,
-          "cost_p50_inr": 7222113.847929791,
-          "cooling_person_degrees_p50": 19.383820648422102,
-          "carbon_t_co2e_p50": 485.26327982074446,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.60421,
-          "lng": 74.015602
-        },
-        {
-          "site_id": "89608e25c8fffff:mini_forest",
-          "h3": "89608e25c8fffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8711609.851210939,
-          "cooling_person_degrees_p50": 153.97429614824668,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.606154,
-          "lng": 74.013266
         },
         {
           "site_id": "89608e25c97ffff:mini_forest",
@@ -27934,32 +28027,6 @@
           "lng": 73.988031
         },
         {
-          "site_id": "89608e25d17ffff:mini_forest",
-          "h3": "89608e25d17ffff",
-          "type": "mini_forest",
-          "area_ha": 0.39282262996941886,
-          "cost_p50_inr": 3407066.6046243254,
-          "cooling_person_degrees_p50": 3.645933656085107,
-          "carbon_t_co2e_p50": 227.8999537479584,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.599937,
-          "lng": 73.990366
-        },
-        {
-          "site_id": "89608e25d33ffff:mini_forest",
-          "h3": "89608e25d33ffff",
-          "type": "mini_forest",
-          "area_ha": 0.8307507507507509,
-          "cost_p50_inr": 7202891.6578901475,
-          "cooling_person_degrees_p50": 1.1918546966701582,
-          "carbon_t_co2e_p50": 481.9683063751112,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.600714,
-          "lng": 73.985094
-        },
-        {
           "site_id": "89608e25da3ffff:mini_forest",
           "h3": "89608e25da3ffff",
           "type": "mini_forest",
@@ -27971,19 +28038,6 @@
           "high_need": false,
           "lat": 18.595661,
           "lng": 73.986827
-        },
-        {
-          "site_id": "89608e25dabffff:mini_forest",
-          "h3": "89608e25dabffff",
-          "type": "mini_forest",
-          "area_ha": 0.59420998980632,
-          "cost_p50_inr": 5159396.227396684,
-          "cooling_person_degrees_p50": 2.574304452454498,
-          "carbon_t_co2e_p50": 344.7368325088033,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.598771,
-          "lng": 73.987429
         },
         {
           "site_id": "89608e25dd7ffff:mini_forest",
@@ -27999,19 +28053,6 @@
           "lng": 73.998577
         },
         {
-          "site_id": "89608e25ddbffff:mini_forest",
-          "h3": "89608e25ddbffff",
-          "type": "mini_forest",
-          "area_ha": 0.8563251783893981,
-          "cost_p50_inr": 7398215.780216094,
-          "cooling_person_degrees_p50": 9.944600832800612,
-          "carbon_t_co2e_p50": 496.8055647999428,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.6046,
-          "lng": 74.002116
-        },
-        {
           "site_id": "89608e26807ffff:mini_forest",
           "h3": "89608e26807ffff",
           "type": "mini_forest",
@@ -28023,19 +28064,6 @@
           "high_need": false,
           "lat": 18.52296,
           "lng": 73.991745
-        },
-        {
-          "site_id": "89608e26827ffff:mini_forest",
-          "h3": "89608e26827ffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8653813.698930763,
-          "cooling_person_degrees_p50": 191.14877887803755,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.522576,
-          "lng": 73.983537
         },
         {
           "site_id": "89608e2682bffff:mini_forest",
@@ -28090,19 +28118,6 @@
           "lng": 73.990011
         },
         {
-          "site_id": "89608e26937ffff:mini_forest",
-          "h3": "89608e26937ffff",
-          "type": "mini_forest",
-          "area_ha": 0.7624999999999998,
-          "cost_p50_inr": 6734786.934197507,
-          "cooling_person_degrees_p50": 107.5215250691369,
-          "carbon_t_co2e_p50": 442.37195485999996,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.512476,
-          "lng": 73.965322
-        },
-        {
           "site_id": "89608e2693bffff:mini_forest",
           "h3": "89608e2693bffff",
           "type": "mini_forest",
@@ -28129,19 +28144,6 @@
           "lng": 73.977665
         },
         {
-          "site_id": "89608e269afffff:mini_forest",
-          "h3": "89608e269afffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8607145.967563396,
-          "cooling_person_degrees_p50": 154.49700226883496,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.510531,
-          "lng": 73.967656
-        },
-        {
           "site_id": "89608e269c7ffff:mini_forest",
           "h3": "89608e269c7ffff",
           "type": "mini_forest",
@@ -28153,19 +28155,6 @@
           "high_need": false,
           "lat": 18.51519,
           "lng": 73.979399
-        },
-        {
-          "site_id": "89608e26a0fffff:mini_forest",
-          "h3": "89608e26a0fffff",
-          "type": "mini_forest",
-          "area_ha": 0.1932448559670782,
-          "cost_p50_inr": 1676136.9082669122,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 112.11292419776463,
-          "people_newly_served_marginal": 0.0,
-          "high_need": false,
-          "lat": 18.547843,
-          "lng": 73.996557
         }
       ],
       "baseline_top_need": {
@@ -28188,7 +28177,7 @@
         },
         "objective_norm": 21.068726371535693
       },
-      "gain_vs_top_need_pct": 33.058403767341076
+      "gain_vs_top_need_pct": 46.2524445589133
     },
     {
       "preset": "access_first",
@@ -28196,34 +28185,34 @@
       "equity_pct": 0,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.7071660909466135,
+        "gap": 0.7056556940477929,
         "prefiltered": true,
         "candidates": 3000
       },
-      "n_sites": 201,
+      "n_sites": 203,
       "by_type": {
-        "mini_forest": 100,
-        "pocket_park": 101
+        "mini_forest": 101,
+        "pocket_park": 102
       },
       "cost_pv_inr": {
-        "p10": 1353589009.484903,
-        "p50": 1374674886.606004,
-        "p90": 1397711039.346849
+        "p10": 1353935098.648212,
+        "p50": 1375051775.9227486,
+        "p90": 1397639211.7016366
       },
       "cooling_person_degrees": {
-        "p10": 27445.36907190147,
-        "p50": 29272.020558171316,
-        "p90": 30975.666822690793
+        "p10": 26681.84591131895,
+        "p50": 28421.777927852665,
+        "p90": 30053.98381960721
       },
       "carbon_t_co2e": {
-        "p10": 51275.06130704171,
-        "p50": 52399.491761295096,
-        "p90": 53490.01500745684
+        "p10": 50959.22504049042,
+        "p50": 52090.05834388279,
+        "p90": 53189.66560639266
       },
-      "people_newly_served": 444610.66983032227,
-      "prob_within_budget": 0.094,
-      "high_need_share_of_spend": 0.4555249919038195,
-      "objective_norm": 48.820247827302616,
+      "people_newly_served": 451657.91136932373,
+      "prob_within_budget": 0.09,
+      "high_need_share_of_spend": 0.4457730095823103,
+      "objective_norm": 49.072062901788414,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -28250,6 +28239,19 @@
           "high_need": true,
           "lat": 18.636692,
           "lng": 73.772738
+        },
+        {
+          "site_id": "8960884026fffff:pocket_park",
+          "h3": "8960884026fffff",
+          "type": "pocket_park",
+          "area_ha": 0.5111957186544341,
+          "cost_p50_inr": 3351437.0110907154,
+          "cooling_person_degrees_p50": 333.6583467057006,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5194.093505859375,
+          "high_need": false,
+          "lat": 18.64444,
+          "lng": 73.763417
         },
         {
           "site_id": "89608840273ffff:pocket_park",
@@ -28343,30 +28345,17 @@
           "lng": 73.785648
         },
         {
-          "site_id": "89608842003ffff:pocket_park",
-          "h3": "89608842003ffff",
+          "site_id": "896088420cbffff:pocket_park",
+          "h3": "896088420cbffff",
           "type": "pocket_park",
-          "area_ha": 0.617781893004115,
-          "cost_p50_inr": 4080734.8572722403,
+          "area_ha": 0.6786851851851852,
+          "cost_p50_inr": 4391228.358990366,
           "cooling_person_degrees_p50": -0.0,
           "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 2804.331039428711,
+          "people_newly_served_marginal": 3012.408134460449,
           "high_need": false,
-          "lat": 18.564906,
-          "lng": 73.794068
-        },
-        {
-          "site_id": "8960884201bffff:pocket_park",
-          "h3": "8960884201bffff",
-          "type": "pocket_park",
-          "area_ha": 0.6264999999999998,
-          "cost_p50_inr": 4099193.7075911826,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 1703.3623352050781,
-          "high_need": false,
-          "lat": 18.566073,
-          "lng": 73.796997
+          "lat": 18.568407,
+          "lng": 73.802854
         },
         {
           "site_id": "89608842257ffff:pocket_park",
@@ -28616,19 +28605,6 @@
           "lng": 73.850459
         },
         {
-          "site_id": "896088500bbffff:pocket_park",
-          "h3": "896088500bbffff",
-          "type": "pocket_park",
-          "area_ha": 0.6120966362601907,
-          "cost_p50_inr": 3996324.461226172,
-          "cooling_person_degrees_p50": 474.630225568801,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 7062.976303100586,
-          "high_need": true,
-          "lat": 18.5125,
-          "lng": 73.878657
-        },
-        {
           "site_id": "896088501bbffff:pocket_park",
           "h3": "896088501bbffff",
           "type": "pocket_park",
@@ -28731,6 +28707,19 @@
           "high_need": false,
           "lat": 18.504337,
           "lng": 73.901447
+        },
+        {
+          "site_id": "896088505cbffff:pocket_park",
+          "h3": "896088505cbffff",
+          "type": "pocket_park",
+          "area_ha": 0.8019475308641975,
+          "cost_p50_inr": 5329564.581555862,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6693.033416748047,
+          "high_need": false,
+          "lat": 18.500454,
+          "lng": 73.884454
         },
         {
           "site_id": "8960885062bffff:pocket_park",
@@ -29149,19 +29138,6 @@
           "lng": 73.847425
         },
         {
-          "site_id": "896088528c3ffff:pocket_park",
-          "h3": "896088528c3ffff",
-          "type": "pocket_park",
-          "area_ha": 0.6636330275229356,
-          "cost_p50_inr": 4413723.308962138,
-          "cooling_person_degrees_p50": 570.5877060588033,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8482.862533569336,
-          "high_need": true,
-          "lat": 18.467428,
-          "lng": 73.859145
-        },
-        {
           "site_id": "89608852b17ffff:pocket_park",
           "h3": "89608852b17ffff",
           "type": "pocket_park",
@@ -29238,6 +29214,32 @@
           "high_need": true,
           "lat": 18.514816,
           "lng": 73.949515
+        },
+        {
+          "site_id": "8960885728fffff:pocket_park",
+          "h3": "8960885728fffff",
+          "type": "pocket_park",
+          "area_ha": 0.5572282828282826,
+          "cost_p50_inr": 3671846.7061124905,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 6782.645523071289,
+          "high_need": true,
+          "lat": 18.481028,
+          "lng": 73.799557
+        },
+        {
+          "site_id": "896088572c3ffff:pocket_park",
+          "h3": "896088572c3ffff",
+          "type": "pocket_park",
+          "area_ha": 0.7120148423354773,
+          "cost_p50_inr": 4697075.209218727,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 5418.593170166016,
+          "high_need": false,
+          "lat": 18.486467,
+          "lng": 73.806011
         },
         {
           "site_id": "8960885746fffff:pocket_park",
@@ -29773,19 +29775,6 @@
           "lng": 73.748427
         },
         {
-          "site_id": "89608843167ffff:mini_forest",
-          "h3": "89608843167ffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8598715.962640017,
-          "cooling_person_degrees_p50": 298.4638767287988,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.614209,
-          "lng": 73.795448
-        },
-        {
           "site_id": "8960884320bffff:mini_forest",
           "h3": "8960884320bffff",
           "type": "mini_forest",
@@ -29929,6 +29918,19 @@
           "lng": 73.857947
         },
         {
+          "site_id": "89608852937ffff:mini_forest",
+          "h3": "89608852937ffff",
+          "type": "mini_forest",
+          "area_ha": 1.0,
+          "cost_p50_inr": 8589258.662512317,
+          "cooling_person_degrees_p50": 456.7862746192974,
+          "carbon_t_co2e_p50": 580.1599408000001,
+          "people_newly_served_marginal": 0.0,
+          "high_need": true,
+          "lat": 18.455389,
+          "lng": 73.821662
+        },
+        {
           "site_id": "89608852947ffff:mini_forest",
           "h3": "89608852947ffff",
           "type": "mini_forest",
@@ -29940,6 +29942,32 @@
           "high_need": false,
           "lat": 18.465101,
           "lng": 73.831645
+        },
+        {
+          "site_id": "89608852b0fffff:mini_forest",
+          "h3": "89608852b0fffff",
+          "type": "mini_forest",
+          "area_ha": 0.336358684742331,
+          "cost_p50_inr": 2863191.906951314,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 195.14183462767664,
+          "people_newly_served_marginal": 0.0,
+          "high_need": false,
+          "lat": 18.482585,
+          "lng": 73.832306
+        },
+        {
+          "site_id": "89608852b8fffff:mini_forest",
+          "h3": "89608852b8fffff",
+          "type": "mini_forest",
+          "area_ha": 0.10946435754076145,
+          "cost_p50_inr": 950680.2452887977,
+          "cooling_person_degrees_p50": -0.0,
+          "carbon_t_co2e_p50": 63.506835190558206,
+          "people_newly_served_marginal": 0.0,
+          "high_need": false,
+          "lat": 18.475591,
+          "lng": 73.836369
         },
         {
           "site_id": "89608852db3ffff:mini_forest",
@@ -30410,19 +30438,6 @@
           "lng": 73.968118
         },
         {
-          "site_id": "896088c9b1bffff:mini_forest",
-          "h3": "896088c9b1bffff",
-          "type": "mini_forest",
-          "area_ha": 1.0,
-          "cost_p50_inr": 8678838.277868822,
-          "cooling_person_degrees_p50": 287.1736577801878,
-          "carbon_t_co2e_p50": 580.1599408000001,
-          "people_newly_served_marginal": 0.0,
-          "high_need": true,
-          "lat": 18.487211,
-          "lng": 73.952312
-        },
-        {
           "site_id": "896088c9b2bffff:mini_forest",
           "h3": "896088c9b2bffff",
           "type": "mini_forest",
@@ -30859,7 +30874,7 @@
         },
         "objective_norm": 34.428468284551634
       },
-      "gain_vs_top_need_pct": 41.801974528180516
+      "gain_vs_top_need_pct": 42.53338979883544
     },
     {
       "preset": "access_first",
@@ -30867,7 +30882,7 @@
       "equity_pct": 50,
       "solver": {
         "status": "FEASIBLE",
-        "gap": 0.7349637947336582,
+        "gap": 0.7345285338090347,
         "prefiltered": true,
         "candidates": 3000
       },
@@ -30877,24 +30892,24 @@
         "pocket_park": 65
       },
       "cost_pv_inr": {
-        "p10": 1358450970.2177956,
-        "p50": 1379310712.5797253,
-        "p90": 1399981023.2176049
+        "p10": 1358430382.5347416,
+        "p50": 1379482694.8444104,
+        "p90": 1400174312.7628906
       },
       "cooling_person_degrees": {
-        "p10": 30808.550842586617,
-        "p50": 32391.205794518406,
-        "p90": 34007.23769775392
+        "p10": 31719.04329124401,
+        "p50": 33400.81149413377,
+        "p90": 35102.056950176506
       },
       "carbon_t_co2e": {
         "p10": 64591.300048341116,
         "p50": 65792.05148644856,
         "p90": 66991.8406026646
       },
-      "people_newly_served": 288943.7857437134,
-      "prob_within_budget": 0.056,
-      "high_need_share_of_spend": 0.7500065380964237,
-      "objective_norm": 44.20102625918689,
+      "people_newly_served": 288128.73111724854,
+      "prob_within_budget": 0.052,
+      "high_need_share_of_spend": 0.7500137842409882,
+      "objective_norm": 44.27362038598088,
       "sites": [
         {
           "site_id": "89608840203ffff:pocket_park",
@@ -30921,19 +30936,6 @@
           "high_need": true,
           "lat": 18.636692,
           "lng": 73.772738
-        },
-        {
-          "site_id": "89608840273ffff:pocket_park",
-          "h3": "89608840273ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7549333333333332,
-          "cost_p50_inr": 4942520.953512386,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8250.378356933594,
-          "high_need": true,
-          "lat": 18.640566,
-          "lng": 73.768078
         },
         {
           "site_id": "896088410a3ffff:pocket_park",
@@ -31105,6 +31107,19 @@
           "lng": 73.839397
         },
         {
+          "site_id": "896088500bbffff:pocket_park",
+          "h3": "896088500bbffff",
+          "type": "pocket_park",
+          "area_ha": 0.6120966362601907,
+          "cost_p50_inr": 3996324.461226172,
+          "cooling_person_degrees_p50": 474.630225568801,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 7062.976303100586,
+          "high_need": true,
+          "lat": 18.5125,
+          "lng": 73.878657
+        },
+        {
           "site_id": "896088501bbffff:pocket_park",
           "h3": "896088501bbffff",
           "type": "pocket_park",
@@ -31116,6 +31131,19 @@
           "high_need": false,
           "lat": 18.504341,
           "lng": 73.85814
+        },
+        {
+          "site_id": "896088501c7ffff:pocket_park",
+          "h3": "896088501c7ffff",
+          "type": "pocket_park",
+          "area_ha": 0.8977617170646822,
+          "cost_p50_inr": 5903647.460273495,
+          "cooling_person_degrees_p50": 880.794801454049,
+          "carbon_t_co2e_p50": 0.0,
+          "people_newly_served_marginal": 8573.271423339844,
+          "high_need": true,
+          "lat": 18.509781,
+          "lng": 73.8646
         },
         {
           "site_id": "8960885025bffff:pocket_park",
@@ -31207,19 +31235,6 @@
           "high_need": false,
           "lat": 18.504337,
           "lng": 73.901447
-        },
-        {
-          "site_id": "89608850567ffff:pocket_park",
-          "h3": "89608850567ffff",
-          "type": "pocket_park",
-          "area_ha": 0.7488967335157845,
-          "cost_p50_inr": 4860338.314653834,
-          "cooling_person_degrees_p50": -0.0,
-          "carbon_t_co2e_p50": 0.0,
-          "people_newly_served_marginal": 8200.92399597168,
-          "high_need": true,
-          "lat": 18.502787,
-          "lng": 73.868664
         },
         {
           "site_id": "89608850837ffff:pocket_park",
@@ -33322,7 +33337,7 @@
         },
         "objective_norm": 34.428468284551634
       },
-      "gain_vs_top_need_pct": 28.385108201343623
+      "gain_vs_top_need_pct": 28.595963143230662
     },
     {
       "preset": "carbon_first",
