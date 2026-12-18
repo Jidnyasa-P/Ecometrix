@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:07:39+00:00",
+  "generated_at": "2026-12-18T09:02:18+00:00",
   "checks": [
     {
       "id": "boundary",
@@ -31,7 +31,7 @@
           "title": "Landsat 8/9 LST",
           "first_observation": "2026-07-19",
           "last_observation": "2026-12-10",
-          "age_days": 7,
+          "age_days": 8,
           "scenes": 12,
           "clear_days": 12,
           "valid_cells_pct": 100.0,
@@ -42,7 +42,7 @@
           "title": "Sentinel-2 NDVI",
           "first_observation": "2026-06-27",
           "last_observation": "2026-12-09",
-          "age_days": 8,
+          "age_days": 9,
           "scenes": 26,
           "clear_days": 26,
           "valid_cells_pct": 100.0,
@@ -94,7 +94,7 @@
         "public_green_total_ha": 776.1,
         "public_green_qualifying_ha": 695.2,
         "forest_reserve_polygons": 105,
-        "open_green_polygons": 499
+        "open_green_polygons": 500
       },
       "note": "OpenStreetMap is crowd-sourced. Compare against the municipality's own park list before relying on it for decisions."
     },
