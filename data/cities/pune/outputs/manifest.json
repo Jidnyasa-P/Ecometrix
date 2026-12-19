@@ -1,7 +1,7 @@
 {
   "pipeline_version": "0.4.0",
-  "generated_at": "2026-12-18T09:02:18+00:00",
-  "git_sha": "a5f899cc9972259cf05f090e72b11be540594bf7",
+  "generated_at": "2026-12-19T08:50:02+00:00",
+  "git_sha": "5a933680de9d9f8c3bde887430860fa4dda52309",
   "city": "Pune",
   "city_slug": "pune",
   "country": "India",
@@ -50,7 +50,12 @@
     "lst_latest_c",
     "lst_latest_nobs",
     "ndvi_latest",
-    "ndvi_latest_nobs"
+    "ndvi_latest_nobs",
+    "pop",
+    "pop_access",
+    "pop_unserved_access",
+    "pop_unserved_300m",
+    "access_share"
   ],
   "layers": {
     "trees": {
@@ -68,7 +73,7 @@
       "source": "https://www.openstreetmap.org (Overpass API)",
       "status": "ok",
       "detail": {
-        "vintage": "queried 2026-12-18",
+        "vintage": "queried 2026-12-19",
         "public_green_polygons": 671,
         "public_green_qualifying_polygons": 244,
         "public_green_total_ha": 776.1,
@@ -116,10 +121,10 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-06-22/2026-12-18",
+        "vintage": "latest available; rolling window 2026-06-23/2026-12-19",
         "first_observation": "2026-07-19",
         "last_observation": "2026-12-10",
-        "age_days": 8,
+        "age_days": 9,
         "scenes": 12,
         "clear_days": 12,
         "valid_cells_pct": 100.0,
@@ -134,10 +139,10 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-06-22/2026-12-18",
+        "vintage": "latest available; rolling window 2026-06-23/2026-12-19",
         "first_observation": "2026-06-27",
         "last_observation": "2026-12-09",
-        "age_days": 9,
+        "age_days": 10,
         "scenes": 26,
         "clear_days": 26,
         "valid_cells_pct": 100.0,
@@ -150,8 +155,12 @@
       "evidence": "MODELLED",
       "license": "CC BY 4.0, WorldPop",
       "source": "https://hub.worldpop.org/geodata/summary?id=49804",
-      "status": "failed",
-      "reason": "ConnectionError: HTTPSConnectionPool(host='data.worldpop.org', port=443): Max retries exceeded with url: /GIS/Population/Global_2000_2020_Constrained/2020/BSGM/IND/ind_ppp_2020_constrained.tif (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+      "status": "ok",
+      "detail": {
+        "vintage": "2020",
+        "read": "full download (windowed read failed: RasterioIOError('Range downloading not supported by this server!'))",
+        "pixels": 58750
+      }
     },
     "popseries": {
       "title": "Population history 2000-2020 (WorldPop yearly)",

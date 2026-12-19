@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:02:18+00:00",
+  "generated_at": "2026-12-19T08:50:02+00:00",
   "checks": [
     {
       "id": "boundary",
@@ -31,7 +31,7 @@
           "title": "Landsat 8/9 LST",
           "first_observation": "2026-07-19",
           "last_observation": "2026-12-10",
-          "age_days": 8,
+          "age_days": 9,
           "scenes": 12,
           "clear_days": 12,
           "valid_cells_pct": 100.0,
@@ -42,7 +42,7 @@
           "title": "Sentinel-2 NDVI",
           "first_observation": "2026-06-27",
           "last_observation": "2026-12-09",
-          "age_days": 9,
+          "age_days": 10,
           "scenes": 26,
           "clear_days": 26,
           "valid_cells_pct": 100.0,
@@ -82,6 +82,20 @@
         "years_ok_sentinel2": 8
       },
       "note": ""
+    },
+    {
+      "id": "population",
+      "title": "Gridded population over time",
+      "status": "pass",
+      "rule": "A yearly series over about two decades plus an official census anchor.",
+      "evidence": {
+        "baseline_dataset": "WorldPop constrained 2020 (100 m)",
+        "people_in_study_area": 6365486,
+        "pixels": 58750,
+        "read_method": "full download (windowed read failed: RasterioIOError('Range downloading not supported by this server!'))",
+        "yearly_series_years_read": 21
+      },
+      "note": "The yearly series is WorldPop's modelled product, not a census count. An official census anchor is still to be added; until then the forecast is labelled MODELLED."
     },
     {
       "id": "parks",
