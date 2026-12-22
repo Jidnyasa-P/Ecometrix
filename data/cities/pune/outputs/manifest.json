@@ -1,7 +1,7 @@
 {
   "pipeline_version": "0.4.0",
-  "generated_at": "2026-12-21T09:58:07+00:00",
-  "git_sha": "f124b7f5be64dd2ec38e8676630062ca1e5950c6",
+  "generated_at": "2026-12-22T09:45:25+00:00",
+  "git_sha": "217b34cb24a563ba8da91465f856bea480e331d9",
   "city": "Pune",
   "city_slug": "pune",
   "country": "India",
@@ -41,6 +41,9 @@
     "lat",
     "lng",
     "area_km2",
+    "dist_park_m",
+    "park_ha",
+    "forest_ha",
     "lst_c",
     "lst_nobs",
     "ndvi",
@@ -48,7 +51,11 @@
     "lst_latest_nobs",
     "ndvi_latest",
     "ndvi_latest_nobs",
-    "pop"
+    "pop",
+    "pop_access",
+    "pop_unserved_access",
+    "pop_unserved_300m",
+    "access_share"
   ],
   "layers": {
     "trees": {
@@ -64,8 +71,16 @@
       "evidence": "MEASURED",
       "license": "ODbL, \u00a9 OpenStreetMap contributors",
       "source": "https://www.openstreetmap.org (Overpass API)",
-      "status": "failed",
-      "reason": "RetryError: HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by ResponseError('too many 502 error responses'))"
+      "status": "ok",
+      "detail": {
+        "vintage": "queried 2026-12-22",
+        "public_green_polygons": 671,
+        "public_green_qualifying_polygons": 244,
+        "public_green_total_ha": 776.1,
+        "public_green_qualifying_ha": 695.2,
+        "forest_reserve_polygons": 105,
+        "open_green_polygons": 500
+      }
     },
     "worldcover": {
       "title": "Land cover (ESA WorldCover)",
@@ -106,10 +121,10 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-06-25/2026-12-21",
+        "vintage": "latest available; rolling window 2026-06-26/2026-12-22",
         "first_observation": "2026-07-19",
         "last_observation": "2026-12-10",
-        "age_days": 11,
+        "age_days": 12,
         "scenes": 12,
         "clear_days": 12,
         "valid_cells_pct": 100.0,
@@ -124,14 +139,14 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-06-25/2026-12-21",
+        "vintage": "latest available; rolling window 2026-06-26/2026-12-22",
         "first_observation": "2026-06-27",
-        "last_observation": "2026-12-19",
-        "age_days": 2,
-        "scenes": 27,
-        "clear_days": 27,
+        "last_observation": "2026-12-21",
+        "age_days": 1,
+        "scenes": 28,
+        "clear_days": 28,
         "valid_cells_pct": 100.0,
-        "mean_clear_observations_per_cell": 19.672,
+        "mean_clear_observations_per_cell": 19.825,
         "window_days": 180
       }
     },
