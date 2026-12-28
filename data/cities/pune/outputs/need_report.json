@@ -40,7 +40,7 @@
         "a": "balanced",
         "b": "heat_first",
         "spearman": 0.835,
-        "top_decile_overlap_pct": 54.0
+        "top_decile_overlap_pct": 54.2
       },
       {
         "a": "balanced",
@@ -57,7 +57,7 @@
       {
         "a": "heat_first",
         "b": "access_first",
-        "spearman": 0.599,
+        "spearman": 0.598,
         "top_decile_overlap_pct": 35.5
       },
       {
@@ -69,7 +69,7 @@
       {
         "a": "access_first",
         "b": "growth_aware",
-        "spearman": 0.952,
+        "spearman": 0.951,
         "top_decile_overlap_pct": 89.0
       }
     ],
