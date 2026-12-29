@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:42:43+00:00",
+  "generated_at": "2026-12-29T10:19:17+00:00",
   "checks": [
     {
       "id": "boundary",
@@ -31,7 +31,7 @@
           "title": "Landsat 8/9 LST",
           "first_observation": "2026-07-19",
           "last_observation": "2026-12-10",
-          "age_days": 18,
+          "age_days": 19,
           "scenes": 12,
           "clear_days": 12,
           "valid_cells_pct": 100.0,
@@ -42,7 +42,7 @@
           "title": "Sentinel-2 NDVI",
           "first_observation": "2026-07-12",
           "last_observation": "2026-12-24",
-          "age_days": 4,
+          "age_days": 5,
           "scenes": 29,
           "clear_days": 28,
           "valid_cells_pct": 100.0,
@@ -103,10 +103,10 @@
       "status": "pass",
       "rule": "Enough mapped public green space to compute who already has access.",
       "evidence": {
-        "public_green_polygons": 676,
-        "public_green_qualifying_polygons": 248,
-        "public_green_total_ha": 780.7,
-        "public_green_qualifying_ha": 699.7,
+        "public_green_polygons": 677,
+        "public_green_qualifying_polygons": 249,
+        "public_green_total_ha": 782.1,
+        "public_green_qualifying_ha": 701.2,
         "forest_reserve_polygons": 105,
         "open_green_polygons": 500
       },

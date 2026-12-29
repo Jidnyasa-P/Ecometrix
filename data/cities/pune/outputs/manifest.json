@@ -1,7 +1,7 @@
 {
   "pipeline_version": "0.4.0",
-  "generated_at": "2026-12-28T10:42:43+00:00",
-  "git_sha": "2113a71723b9126ee4b838fbbbab282a126ccb1a",
+  "generated_at": "2026-12-29T10:19:17+00:00",
+  "git_sha": "a2fd2ad75aa8dae8e112e57ff25ca5e5baf50712",
   "city": "Pune",
   "city_slug": "pune",
   "country": "India",
@@ -73,11 +73,11 @@
       "source": "https://www.openstreetmap.org (Overpass API)",
       "status": "ok",
       "detail": {
-        "vintage": "queried 2026-12-28",
-        "public_green_polygons": 676,
-        "public_green_qualifying_polygons": 248,
-        "public_green_total_ha": 780.7,
-        "public_green_qualifying_ha": 699.7,
+        "vintage": "queried 2026-12-29",
+        "public_green_polygons": 677,
+        "public_green_qualifying_polygons": 249,
+        "public_green_total_ha": 782.1,
+        "public_green_qualifying_ha": 701.2,
         "forest_reserve_polygons": 105,
         "open_green_polygons": 500
       }
@@ -121,10 +121,10 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-07-02/2026-12-28",
+        "vintage": "latest available; rolling window 2026-07-03/2026-12-29",
         "first_observation": "2026-07-19",
         "last_observation": "2026-12-10",
-        "age_days": 18,
+        "age_days": 19,
         "scenes": 12,
         "clear_days": 12,
         "valid_cells_pct": 100.0,
@@ -139,10 +139,10 @@
       "source": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a",
       "status": "ok",
       "detail": {
-        "vintage": "latest available; rolling window 2026-07-02/2026-12-28",
+        "vintage": "latest available; rolling window 2026-07-03/2026-12-29",
         "first_observation": "2026-07-12",
         "last_observation": "2026-12-24",
-        "age_days": 4,
+        "age_days": 5,
         "scenes": 29,
         "clear_days": 28,
         "valid_cells_pct": 100.0,
